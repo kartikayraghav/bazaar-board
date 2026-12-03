@@ -1,0 +1,4519 @@
+{
+  "asOf": "2026-12-03T06:50:04.202Z",
+  "sources": [
+    "Screener.in company pages (financials, ratios, shareholding)",
+    "Yahoo Finance chart (last price and day change)"
+  ],
+  "stocks": [
+    {
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services Ltd",
+      "price": 2500.5,
+      "weekHigh": 3350,
+      "weekLow": 1976,
+      "marketCapCr": 904612,
+      "pe": 16.5,
+      "bookValue": 329,
+      "pb": 7.600303951367781,
+      "dividendYield": 2.53,
+      "roce": 63,
+      "roe": 51.8,
+      "roa": 27.297465874027832,
+      "opm": 27,
+      "npm": 18.520640698671638,
+      "financingMargin": null,
+      "interestCoverage": 59.0040749796251,
+      "debtToEquity": 0.10521260723610593,
+      "equity": 107240,
+      "salesCagr3y": 6,
+      "profitCagr3y": 8,
+      "promoterPct": 71.77,
+      "revenueLatest": 267021,
+      "profitLatest": 49454,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 164177,
+          "profit": 32562
+        },
+        {
+          "year": "FY2022",
+          "revenue": 191754,
+          "profit": 38449
+        },
+        {
+          "year": "FY2023",
+          "revenue": 225458,
+          "profit": 42303
+        },
+        {
+          "year": "FY2024",
+          "revenue": 240893,
+          "profit": 46099
+        },
+        {
+          "year": "FY2025",
+          "revenue": 255324,
+          "profit": 48797
+        },
+        {
+          "year": "FY2026",
+          "revenue": 267021,
+          "profit": 49454
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/TCS/consolidated/",
+      "sectorSlug": "information-technology",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.864,
+      "quotePrice": 2500.5
+    },
+    {
+      "symbol": "INFY",
+      "name": "Infosys Ltd",
+      "price": 1149.3,
+      "weekHigh": 1728,
+      "weekLow": 980,
+      "marketCapCr": 467109,
+      "pe": 14.8,
+      "bookValue": 244,
+      "pb": 4.710245901639344,
+      "dividendYield": 4.15,
+      "roce": 40,
+      "roe": 31.9,
+      "roa": 19.10323550762211,
+      "opm": 24,
+      "npm": 16.498180800447805,
+      "financingMargin": null,
+      "interestCoverage": 101.63461538461539,
+      "debtToEquity": 0.09882393486408478,
+      "equity": 92852,
+      "salesCagr3y": 7,
+      "profitCagr3y": 8,
+      "promoterPct": 13.9,
+      "revenueLatest": 178650,
+      "profitLatest": 29474,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 100472,
+          "profit": 19423
+        },
+        {
+          "year": "FY2022",
+          "revenue": 121641,
+          "profit": 22146
+        },
+        {
+          "year": "FY2023",
+          "revenue": 146767,
+          "profit": 24108
+        },
+        {
+          "year": "FY2024",
+          "revenue": 153670,
+          "profit": 26248
+        },
+        {
+          "year": "FY2025",
+          "revenue": 162990,
+          "profit": 26750
+        },
+        {
+          "year": "FY2026",
+          "revenue": 178650,
+          "profit": 29474
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/INFY/consolidated/",
+      "sectorSlug": "information-technology",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.58,
+      "quotePrice": 1149.3
+    },
+    {
+      "symbol": "HCLTECH",
+      "name": "HCL Technologies Ltd",
+      "price": 1374.6,
+      "weekHigh": 1780,
+      "weekLow": 1030,
+      "marketCapCr": 373048,
+      "pe": 19.6,
+      "bookValue": 280,
+      "pb": 4.909285714285714,
+      "dividendYield": 3.89,
+      "roce": 30.4,
+      "roe": 23.8,
+      "roa": 14.465911460143166,
+      "opm": 21,
+      "npm": 12.795057782149005,
+      "financingMargin": null,
+      "interestCoverage": 30.78481012658228,
+      "debtToEquity": 0.06938069580256769,
+      "equity": 75165,
+      "salesCagr3y": 9,
+      "profitCagr3y": 6,
+      "promoterPct": 60.88,
+      "revenueLatest": 130144,
+      "profitLatest": 16652,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 75379,
+          "profit": 11169
+        },
+        {
+          "year": "FY2022",
+          "revenue": 85651,
+          "profit": 13523
+        },
+        {
+          "year": "FY2023",
+          "revenue": 101456,
+          "profit": 14845
+        },
+        {
+          "year": "FY2024",
+          "revenue": 109913,
+          "profit": 15710
+        },
+        {
+          "year": "FY2025",
+          "revenue": 117055,
+          "profit": 17399
+        },
+        {
+          "year": "FY2026",
+          "revenue": 130144,
+          "profit": 16652
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/HCLTECH/consolidated/",
+      "sectorSlug": "information-technology",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -1.462,
+      "quotePrice": 1374.6
+    },
+    {
+      "symbol": "WIPRO",
+      "name": "Wipro Ltd",
+      "price": 191,
+      "weekHigh": 273,
+      "weekLow": 157,
+      "marketCapCr": 189203,
+      "pe": 14.3,
+      "bookValue": 79.7,
+      "pb": 2.396486825595985,
+      "dividendYield": 5.76,
+      "roce": 17.8,
+      "roe": 15.5,
+      "roa": 9.416257346469434,
+      "opm": 19,
+      "npm": 14.322421834513733,
+      "financingMargin": null,
+      "interestCoverage": 12.216049382716049,
+      "debtToEquity": 0.23052977198104954,
+      "equity": 88019,
+      "salesCagr3y": 1,
+      "profitCagr3y": 5,
+      "promoterPct": 72.57,
+      "revenueLatest": 92624,
+      "profitLatest": 13266,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 61935,
+          "profit": 10868
+        },
+        {
+          "year": "FY2022",
+          "revenue": 79312,
+          "profit": 12243
+        },
+        {
+          "year": "FY2023",
+          "revenue": 90488,
+          "profit": 11366
+        },
+        {
+          "year": "FY2024",
+          "revenue": 89760,
+          "profit": 11112
+        },
+        {
+          "year": "FY2025",
+          "revenue": 89088,
+          "profit": 13218
+        },
+        {
+          "year": "FY2026",
+          "revenue": 92624,
+          "profit": 13266
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/WIPRO/consolidated/",
+      "sectorSlug": "information-technology",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -1.047,
+      "quotePrice": 191
+    },
+    {
+      "symbol": "TECHM",
+      "name": "Tech Mahindra Ltd",
+      "price": 892.1,
+      "weekHigh": 955,
+      "weekLow": 652,
+      "marketCapCr": 174704,
+      "pe": 30.6,
+      "bookValue": 151,
+      "pb": 5.907947019867549,
+      "dividendYield": 2.79,
+      "roce": 23.1,
+      "roe": 17.5,
+      "roa": 9.774650178978197,
+      "opm": 16,
+      "npm": 8.45903370588753,
+      "financingMargin": null,
+      "interestCoverage": 26.80415430267062,
+      "debtToEquity": 0.07381145326850351,
+      "equity": 29616,
+      "salesCagr3y": 2,
+      "profitCagr3y": 1,
+      "promoterPct": 34.96,
+      "revenueLatest": 56815,
+      "profitLatest": 4806,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 37855,
+          "profit": 4353
+        },
+        {
+          "year": "FY2022",
+          "revenue": 44646,
+          "profit": 5630
+        },
+        {
+          "year": "FY2023",
+          "revenue": 53290,
+          "profit": 4857
+        },
+        {
+          "year": "FY2024",
+          "revenue": 51996,
+          "profit": 2397
+        },
+        {
+          "year": "FY2025",
+          "revenue": 52988,
+          "profit": 4253
+        },
+        {
+          "year": "FY2026",
+          "revenue": 56815,
+          "profit": 4806
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/TECHM/consolidated/",
+      "sectorSlug": "information-technology",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -1.587,
+      "quotePrice": 892.1
+    },
+    {
+      "symbol": "LTM",
+      "name": "LTM Ltd",
+      "price": 4187,
+      "weekHigh": 6430,
+      "weekLow": 3528,
+      "marketCapCr": 124247,
+      "pe": 22.2,
+      "bookValue": 872,
+      "pb": 4.801605504587156,
+      "dividendYield": 1.76,
+      "roce": 29.6,
+      "roe": 23.1,
+      "roa": 13.413911919888017,
+      "opm": 18,
+      "npm": 11.777914342441145,
+      "financingMargin": null,
+      "interestCoverage": 27.3731884057971,
+      "debtToEquity": 0.09614984391259106,
+      "equity": 24025,
+      "salesCagr3y": 8,
+      "profitCagr3y": 7,
+      "promoterPct": 69.01,
+      "revenueLatest": 42308,
+      "profitLatest": 4983,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 12370,
+          "profit": 1938
+        },
+        {
+          "year": "FY2022",
+          "revenue": 26109,
+          "profit": 3950
+        },
+        {
+          "year": "FY2023",
+          "revenue": 33183,
+          "profit": 4410
+        },
+        {
+          "year": "FY2024",
+          "revenue": 35517,
+          "profit": 4585
+        },
+        {
+          "year": "FY2025",
+          "revenue": 38008,
+          "profit": 4602
+        },
+        {
+          "year": "FY2026",
+          "revenue": 42308,
+          "profit": 4983
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/LTM/consolidated/",
+      "sectorSlug": "information-technology",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -1.11,
+      "quotePrice": 4187
+    },
+    {
+      "symbol": "PERSISTENT",
+      "name": "Persistent Systems Ltd",
+      "price": 6170,
+      "weekHigh": 6599,
+      "weekLow": 4243,
+      "marketCapCr": 102199,
+      "pe": 54.7,
+      "bookValue": 544,
+      "pb": 11.341911764705882,
+      "dividendYield": 0.64,
+      "roce": 34.4,
+      "roe": 27.2,
+      "roa": 16.440409026798307,
+      "opm": 19,
+      "npm": 12.6457824789802,
+      "financingMargin": null,
+      "interestCoverage": 38.3013698630137,
+      "debtToEquity": 0.06085736157182955,
+      "equity": 7838,
+      "salesCagr3y": 21,
+      "profitCagr3y": 28,
+      "promoterPct": 28.82,
+      "revenueLatest": 14748,
+      "profitLatest": 1865,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 4188,
+          "profit": 451
+        },
+        {
+          "year": "FY2022",
+          "revenue": 5711,
+          "profit": 690
+        },
+        {
+          "year": "FY2023",
+          "revenue": 8351,
+          "profit": 921
+        },
+        {
+          "year": "FY2024",
+          "revenue": 9822,
+          "profit": 1093
+        },
+        {
+          "year": "FY2025",
+          "revenue": 11939,
+          "profit": 1400
+        },
+        {
+          "year": "FY2026",
+          "revenue": 14748,
+          "profit": 1865
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/PERSISTENT/consolidated/",
+      "sectorSlug": "information-technology",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.21,
+      "quotePrice": 6170
+    },
+    {
+      "symbol": "COFORGE",
+      "name": "Coforge Ltd",
+      "price": 2077.8,
+      "weekHigh": 2186,
+      "weekLow": 1008,
+      "marketCapCr": 91762,
+      "pe": 42.2,
+      "bookValue": 505,
+      "pb": 4.114455445544555,
+      "dividendYield": 0.58,
+      "roce": 23.5,
+      "roe": 21.4,
+      "roa": 11.754007813552473,
+      "opm": 18,
+      "npm": 10.638297872340425,
+      "financingMargin": null,
+      "interestCoverage": 17.37278106508876,
+      "debtToEquity": 0.07633427702631855,
+      "equity": 9537,
+      "salesCagr3y": 27,
+      "profitCagr3y": 33,
+      "promoterPct": 0,
+      "revenueLatest": 16403,
+      "profitLatest": 1745,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 4663,
+          "profit": 466
+        },
+        {
+          "year": "FY2022",
+          "revenue": 6432,
+          "profit": 715
+        },
+        {
+          "year": "FY2023",
+          "revenue": 8015,
+          "profit": 745
+        },
+        {
+          "year": "FY2024",
+          "revenue": 9009,
+          "profit": 836
+        },
+        {
+          "year": "FY2025",
+          "revenue": 12073,
+          "profit": 936
+        },
+        {
+          "year": "FY2026",
+          "revenue": 16403,
+          "profit": 1745
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/COFORGE/consolidated/",
+      "sectorSlug": "information-technology",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": 0.717,
+      "quotePrice": 2077.8
+    },
+    {
+      "symbol": "HDFCBANK",
+      "name": "HDFC Bank Ltd",
+      "price": 858,
+      "weekHigh": 1008,
+      "weekLow": 669,
+      "marketCapCr": 1325534,
+      "pe": 16.6,
+      "bookValue": 391,
+      "pb": 2.1943734015345266,
+      "dividendYield": 1.49,
+      "roce": 7.02,
+      "roe": 13.6,
+      "roa": 1.6141773918174722,
+      "opm": null,
+      "npm": 22.72392180485636,
+      "financingMargin": -12,
+      "interestCoverage": null,
+      "debtToEquity": 1.0041395149635104,
+      "equity": 586059,
+      "salesCagr3y": 27,
+      "profitCagr3y": 18,
+      "promoterPct": 0,
+      "revenueLatest": 348615,
+      "profitLatest": 79219,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 128552,
+          "profit": 31857
+        },
+        {
+          "year": "FY2022",
+          "revenue": 135936,
+          "profit": 38151
+        },
+        {
+          "year": "FY2023",
+          "revenue": 170754,
+          "profit": 46149
+        },
+        {
+          "year": "FY2024",
+          "revenue": 283649,
+          "profit": 65446
+        },
+        {
+          "year": "FY2025",
+          "revenue": 336367,
+          "profit": 73440
+        },
+        {
+          "year": "FY2026",
+          "revenue": 348615,
+          "profit": 79219
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/HDFCBANK/consolidated/",
+      "sectorSlug": "banks",
+      "lens": "bank",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.017,
+      "quotePrice": 858
+    },
+    {
+      "symbol": "ICICIBANK",
+      "name": "ICICI Bank Ltd",
+      "price": 1638,
+      "weekHigh": 1685,
+      "weekLow": 1188,
+      "marketCapCr": 1180243,
+      "pe": 20,
+      "bookValue": 540,
+      "pb": 3.033333333333333,
+      "dividendYield": 0.72,
+      "roce": 7.18,
+      "roe": 15.9,
+      "roa": 1.9878551983909407,
+      "opm": null,
+      "npm": 29.67759120572898,
+      "financingMargin": -19,
+      "interestCoverage": null,
+      "debtToEquity": 0.6066875998457555,
+      "equity": 363060,
+      "salesCagr3y": 17,
+      "profitCagr3y": 17,
+      "promoterPct": null,
+      "revenueLatest": 195218,
+      "profitLatest": 57936,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 89163,
+          "profit": 20364
+        },
+        {
+          "year": "FY2022",
+          "revenue": 95407,
+          "profit": 26538
+        },
+        {
+          "year": "FY2023",
+          "revenue": 121067,
+          "profit": 35461
+        },
+        {
+          "year": "FY2024",
+          "revenue": 159516,
+          "profit": 46081
+        },
+        {
+          "year": "FY2025",
+          "revenue": 186331,
+          "profit": 54569
+        },
+        {
+          "year": "FY2026",
+          "revenue": 195218,
+          "profit": 57936
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/ICICIBANK/consolidated/",
+      "sectorSlug": "banks",
+      "lens": "bank",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.727,
+      "quotePrice": 1638
+    },
+    {
+      "symbol": "SBIN",
+      "name": "State Bank of India",
+      "price": 1116,
+      "weekHigh": 1235,
+      "weekLow": 934,
+      "marketCapCr": 1031169,
+      "pe": 12.1,
+      "bookValue": 728,
+      "pb": 1.532967032967033,
+      "dividendYield": 1.54,
+      "roce": 6.13,
+      "roe": 15.4,
+      "roa": 1.0415114402098933,
+      "opm": null,
+      "npm": 16.830539118681457,
+      "financingMargin": -15,
+      "interestCoverage": null,
+      "debtToEquity": 1.3039113886041827,
+      "equity": 596131,
+      "salesCagr3y": 14,
+      "profitCagr3y": 14,
+      "promoterPct": 55.45,
+      "revenueLatest": 514933,
+      "profitLatest": 86666,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 278115,
+          "profit": 23888
+        },
+        {
+          "year": "FY2022",
+          "revenue": 289973,
+          "profit": 37183
+        },
+        {
+          "year": "FY2023",
+          "revenue": 350845,
+          "profit": 57750
+        },
+        {
+          "year": "FY2024",
+          "revenue": 439189,
+          "profit": 69543
+        },
+        {
+          "year": "FY2025",
+          "revenue": 490313,
+          "profit": 80523
+        },
+        {
+          "year": "FY2026",
+          "revenue": 514933,
+          "profit": 86666
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/SBIN/consolidated/",
+      "sectorSlug": "banks",
+      "lens": "bank",
+      "note": "India's largest bank. A lower multiple is common for a public-sector lender. The score asks whether the return on assets justifies it.",
+      "pledgePct": null,
+      "description": null,
+      "changePct": -1.544,
+      "quotePrice": 1116
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank Ltd",
+      "price": 515.4,
+      "weekHigh": 525,
+      "weekLow": 345,
+      "marketCapCr": 513363,
+      "pe": 24.2,
+      "bookValue": 196,
+      "pb": 2.6295918367346935,
+      "dividendYield": 0.13,
+      "roce": 6.98,
+      "roe": 11.4,
+      "roa": 1.9223543458782701,
+      "opm": null,
+      "npm": 27.640761811954544,
+      "financingMargin": -16,
+      "interestCoverage": null,
+      "debtToEquity": 0.5263814242989416,
+      "equity": 181226,
+      "salesCagr3y": 18,
+      "profitCagr3y": 9,
+      "promoterPct": 25.86,
+      "revenueLatest": 69781,
+      "profitLatest": 19288,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 32820,
+          "profit": 9990
+        },
+        {
+          "year": "FY2022",
+          "revenue": 33740,
+          "profit": 12089
+        },
+        {
+          "year": "FY2023",
+          "revenue": 42151,
+          "profit": 14925
+        },
+        {
+          "year": "FY2024",
+          "revenue": 56237,
+          "profit": 18213
+        },
+        {
+          "year": "FY2025",
+          "revenue": 65669,
+          "profit": 22126
+        },
+        {
+          "year": "FY2026",
+          "revenue": 69781,
+          "profit": 19288
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/KOTAKBANK/consolidated/",
+      "sectorSlug": "banks",
+      "lens": "bank",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.76,
+      "quotePrice": 515.4
+    },
+    {
+      "symbol": "AXISBANK",
+      "name": "Axis Bank Ltd",
+      "price": 1405.9,
+      "weekHigh": 1459,
+      "weekLow": 1150,
+      "marketCapCr": 439073,
+      "pe": 14.6,
+      "bookValue": 738,
+      "pb": 1.9050135501355014,
+      "dividendYield": 0.07,
+      "roce": 6.24,
+      "roe": 13.1,
+      "roa": 1.3641992754554098,
+      "opm": null,
+      "npm": 20.03048182408064,
+      "financingMargin": 3,
+      "interestCoverage": null,
+      "debtToEquity": 1.3044839003701705,
+      "equity": 215036,
+      "salesCagr3y": 15,
+      "profitCagr3y": 35,
+      "promoterPct": 7.86,
+      "revenueLatest": 132538,
+      "profitLatest": 26548,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 64397,
+          "profit": 7252
+        },
+        {
+          "year": "FY2022",
+          "revenue": 68846,
+          "profit": 14207
+        },
+        {
+          "year": "FY2023",
+          "revenue": 87448,
+          "profit": 10919
+        },
+        {
+          "year": "FY2024",
+          "revenue": 112759,
+          "profit": 26492
+        },
+        {
+          "year": "FY2025",
+          "revenue": 127374,
+          "profit": 28191
+        },
+        {
+          "year": "FY2026",
+          "revenue": 132538,
+          "profit": 26548
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/AXISBANK/consolidated/",
+      "sectorSlug": "banks",
+      "lens": "bank",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.206,
+      "quotePrice": 1405.9
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "name": "IndusInd Bank Ltd",
+      "price": 921.2,
+      "weekHigh": 1078,
+      "weekLow": 750,
+      "marketCapCr": 71744,
+      "pe": 23.9,
+      "bookValue": 870,
+      "pb": 1.0588505747126438,
+      "dividendYield": 0.16,
+      "roce": 5.68,
+      "roe": 1.36,
+      "roa": 0.1636013647555917,
+      "opm": null,
+      "npm": 1.9221206027977773,
+      "financingMargin": -12,
+      "interestCoverage": null,
+      "debtToEquity": 0.6508822634621235,
+      "equity": 65740,
+      "salesCagr3y": 8,
+      "profitCagr3y": -51,
+      "promoterPct": 15.82,
+      "revenueLatest": 46251,
+      "profitLatest": 889,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 29000,
+          "profit": 2930
+        },
+        {
+          "year": "FY2022",
+          "revenue": 30822,
+          "profit": 4805
+        },
+        {
+          "year": "FY2023",
+          "revenue": 36368,
+          "profit": 7444
+        },
+        {
+          "year": "FY2024",
+          "revenue": 45748,
+          "profit": 8977
+        },
+        {
+          "year": "FY2025",
+          "revenue": 48668,
+          "profit": 2576
+        },
+        {
+          "year": "FY2026",
+          "revenue": 46251,
+          "profit": 889
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/INDUSINDBK/consolidated/",
+      "sectorSlug": "banks",
+      "lens": "bank",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -1.476,
+      "quotePrice": 921.2
+    },
+    {
+      "symbol": "BANKBARODA",
+      "name": "Bank of Baroda",
+      "price": 273.95,
+      "weekHigh": 326,
+      "weekLow": 224,
+      "marketCapCr": 142083,
+      "pe": 6.03,
+      "bookValue": 338,
+      "pb": 0.8105029585798816,
+      "dividendYield": 3.08,
+      "roce": 5.63,
+      "roe": 12.7,
+      "roa": 0.9550389367518684,
+      "opm": null,
+      "npm": 14.944377429299022,
+      "financingMargin": 3,
+      "interestCoverage": null,
+      "debtToEquity": 1.0266957659357685,
+      "equity": 165869,
+      "salesCagr3y": 13,
+      "profitCagr3y": 10,
+      "promoterPct": 63.97,
+      "revenueLatest": 134298,
+      "profitLatest": 20070,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 74314,
+          "profit": 1620
+        },
+        {
+          "year": "FY2022",
+          "revenue": 73385,
+          "profit": 7933
+        },
+        {
+          "year": "FY2023",
+          "revenue": 94139,
+          "profit": 15005
+        },
+        {
+          "year": "FY2024",
+          "revenue": 118379,
+          "profit": 18869
+        },
+        {
+          "year": "FY2025",
+          "revenue": 127945,
+          "profit": 20865
+        },
+        {
+          "year": "FY2026",
+          "revenue": 134298,
+          "profit": 20070
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/BANKBARODA/consolidated/",
+      "sectorSlug": "banks",
+      "lens": "bank",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -1.439,
+      "quotePrice": 273.95
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "name": "Sun Pharmaceutical Industries Ltd",
+      "price": 1887.2,
+      "weekHigh": 2048,
+      "weekLow": 1584,
+      "marketCapCr": 452815,
+      "pe": 36.8,
+      "bookValue": 372,
+      "pb": 5.073118279569893,
+      "dividendYield": 0.84,
+      "roce": 20.5,
+      "roe": 16,
+      "roa": 10.61647310598024,
+      "opm": 28,
+      "npm": 19.68629195032671,
+      "financingMargin": null,
+      "interestCoverage": 48.67551622418879,
+      "debtToEquity": 0.0553667584061266,
+      "equity": 83570,
+      "salesCagr3y": 10,
+      "profitCagr3y": 13,
+      "promoterPct": 52.68,
+      "revenueLatest": 58462,
+      "profitLatest": 11509,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 33498,
+          "profit": 2272
+        },
+        {
+          "year": "FY2022",
+          "revenue": 38654,
+          "profit": 3389
+        },
+        {
+          "year": "FY2023",
+          "revenue": 43886,
+          "profit": 8513
+        },
+        {
+          "year": "FY2024",
+          "revenue": 48497,
+          "profit": 9610
+        },
+        {
+          "year": "FY2025",
+          "revenue": 52578,
+          "profit": 10965
+        },
+        {
+          "year": "FY2026",
+          "revenue": 58462,
+          "profit": 11509
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/SUNPHARMA/consolidated/",
+      "sectorSlug": "pharmaceuticals",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.438,
+      "quotePrice": 1887.2
+    },
+    {
+      "symbol": "DRREDDY",
+      "name": "Dr Reddys Laboratories Ltd",
+      "price": 1379.2,
+      "weekHigh": 1415,
+      "weekLow": 1080,
+      "marketCapCr": 115314,
+      "pe": 41.2,
+      "bookValue": 465,
+      "pb": 2.9660215053763443,
+      "dividendYield": 0.59,
+      "roce": 13,
+      "roe": 11.2,
+      "roa": 7.349276207646217,
+      "opm": 19,
+      "npm": 12.338278931750741,
+      "financingMargin": null,
+      "interestCoverage": 17.25668449197861,
+      "debtToEquity": 0.20410640768499946,
+      "equity": 37892,
+      "salesCagr3y": 11,
+      "profitCagr3y": -4,
+      "promoterPct": 26.63,
+      "revenueLatest": 33700,
+      "profitLatest": 4158,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 19048,
+          "profit": 1952
+        },
+        {
+          "year": "FY2022",
+          "revenue": 21545,
+          "profit": 2182
+        },
+        {
+          "year": "FY2023",
+          "revenue": 24670,
+          "profit": 4507
+        },
+        {
+          "year": "FY2024",
+          "revenue": 28011,
+          "profit": 5578
+        },
+        {
+          "year": "FY2025",
+          "revenue": 32644,
+          "profit": 5725
+        },
+        {
+          "year": "FY2026",
+          "revenue": 33700,
+          "profit": 4158
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/DRREDDY/consolidated/",
+      "sectorSlug": "pharmaceuticals",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": 0.981,
+      "quotePrice": 1379.2
+    },
+    {
+      "symbol": "CIPLA",
+      "name": "Cipla Ltd",
+      "price": 1441,
+      "weekHigh": 1540,
+      "weekLow": 1166,
+      "marketCapCr": 115851,
+      "pe": 37.3,
+      "bookValue": 438,
+      "pb": 3.2899543378995433,
+      "dividendYield": 0.91,
+      "roce": 15.5,
+      "roe": 11.6,
+      "roa": 9.120751954278157,
+      "opm": 21,
+      "npm": 13.713027731420658,
+      "financingMargin": null,
+      "interestCoverage": 108.94444444444444,
+      "debtToEquity": 0.01783224907063197,
+      "equity": 34432,
+      "salesCagr3y": 7,
+      "profitCagr3y": 10,
+      "promoterPct": 29.2,
+      "revenueLatest": 28163,
+      "profitLatest": 3862,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 19160,
+          "profit": 2389
+        },
+        {
+          "year": "FY2022",
+          "revenue": 21763,
+          "profit": 2547
+        },
+        {
+          "year": "FY2023",
+          "revenue": 22753,
+          "profit": 2833
+        },
+        {
+          "year": "FY2024",
+          "revenue": 25774,
+          "profit": 4154
+        },
+        {
+          "year": "FY2025",
+          "revenue": 27548,
+          "profit": 5269
+        },
+        {
+          "year": "FY2026",
+          "revenue": 28163,
+          "profit": 3862
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/CIPLA/consolidated/",
+      "sectorSlug": "pharmaceuticals",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": 0.544,
+      "quotePrice": 1441
+    },
+    {
+      "symbol": "DIVISLAB",
+      "name": "Divis Laboratories Ltd",
+      "price": 12501,
+      "weekHigh": 12540,
+      "weekLow": 5648,
+      "marketCapCr": 331703,
+      "pe": 97,
+      "bookValue": 678,
+      "pb": 18.438053097345133,
+      "dividendYield": 0.24,
+      "roce": 22,
+      "roe": 16.5,
+      "roa": 12.827813577101754,
+      "opm": 33,
+      "npm": 24.31818181818182,
+      "financingMargin": null,
+      "interestCoverage": 143.41666666666666,
+      "debtToEquity": 0.0004176361792255832,
+      "equity": 16761,
+      "salesCagr3y": 11,
+      "profitCagr3y": 13,
+      "promoterPct": 51.87,
+      "revenueLatest": 10560,
+      "profitLatest": 2568,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 6969,
+          "profit": 1984
+        },
+        {
+          "year": "FY2022",
+          "revenue": 8960,
+          "profit": 2960
+        },
+        {
+          "year": "FY2023",
+          "revenue": 7768,
+          "profit": 1823
+        },
+        {
+          "year": "FY2024",
+          "revenue": 7845,
+          "profit": 1600
+        },
+        {
+          "year": "FY2025",
+          "revenue": 9360,
+          "profit": 2191
+        },
+        {
+          "year": "FY2026",
+          "revenue": 10560,
+          "profit": 2568
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/DIVISLAB/consolidated/",
+      "sectorSlug": "pharmaceuticals",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": 0.41,
+      "quotePrice": 12501
+    },
+    {
+      "symbol": "LUPIN",
+      "name": "Lupin Ltd",
+      "price": 2100.4,
+      "weekHigh": 2530,
+      "weekLow": 1893,
+      "marketCapCr": 96066,
+      "pe": 17,
+      "bookValue": 526,
+      "pb": 3.9931558935361218,
+      "dividendYield": 0.84,
+      "roce": 29.9,
+      "roe": 28.7,
+      "roa": 14.038169139621454,
+      "opm": 29,
+      "npm": 19.15373059589384,
+      "financingMargin": null,
+      "interestCoverage": 18.80184331797235,
+      "debtToEquity": 0.2947255880256593,
+      "equity": 22448,
+      "salesCagr3y": 19,
+      "profitCagr3y": 140,
+      "promoterPct": 46.84,
+      "revenueLatest": 27958,
+      "profitLatest": 5355,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 15163,
+          "profit": 1228
+        },
+        {
+          "year": "FY2022",
+          "revenue": 16405,
+          "profit": -1528
+        },
+        {
+          "year": "FY2023",
+          "revenue": 16642,
+          "profit": 448
+        },
+        {
+          "year": "FY2024",
+          "revenue": 20011,
+          "profit": 1936
+        },
+        {
+          "year": "FY2025",
+          "revenue": 22708,
+          "profit": 3306
+        },
+        {
+          "year": "FY2026",
+          "revenue": 27958,
+          "profit": 5355
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/LUPIN/consolidated/",
+      "sectorSlug": "pharmaceuticals",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -1.694,
+      "quotePrice": 2100.4
+    },
+    {
+      "symbol": "TORNTPHARM",
+      "name": "Torrent Pharmaceuticals Ltd",
+      "price": 5071,
+      "weekHigh": 5250,
+      "weekLow": 3695,
+      "marketCapCr": 192533,
+      "pe": 88.6,
+      "bookValue": 483,
+      "pb": 10.49896480331263,
+      "dividendYield": 0.75,
+      "roce": 15.2,
+      "roe": 27.4,
+      "roa": 4.902095657357729,
+      "opm": 33,
+      "npm": 15.293276108726753,
+      "financingMargin": null,
+      "interestCoverage": 11.838961038961038,
+      "debtToEquity": 1.7913686218407248,
+      "equity": 8388,
+      "salesCagr3y": 13,
+      "profitCagr3y": 22,
+      "promoterPct": 60.78,
+      "revenueLatest": 13980,
+      "profitLatest": 2138,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 8005,
+          "profit": 1252
+        },
+        {
+          "year": "FY2022",
+          "revenue": 8508,
+          "profit": 777
+        },
+        {
+          "year": "FY2023",
+          "revenue": 9620,
+          "profit": 1245
+        },
+        {
+          "year": "FY2024",
+          "revenue": 10728,
+          "profit": 1656
+        },
+        {
+          "year": "FY2025",
+          "revenue": 11516,
+          "profit": 1911
+        },
+        {
+          "year": "FY2026",
+          "revenue": 13980,
+          "profit": 2138
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/TORNTPHARM/consolidated/",
+      "sectorSlug": "pharmaceuticals",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.079,
+      "quotePrice": 5071
+    },
+    {
+      "symbol": "AUROPHARMA",
+      "name": "Aurobindo Pharma Ltd",
+      "price": 1857.2,
+      "weekHigh": 1868,
+      "weekLow": 1106,
+      "marketCapCr": 106876,
+      "pe": 26.3,
+      "bookValue": 685,
+      "pb": 2.711240875912409,
+      "dividendYield": 0.38,
+      "roce": 12.9,
+      "roe": 10.1,
+      "roa": 6.019314042202213,
+      "opm": 20,
+      "npm": 10.409176002139482,
+      "financingMargin": null,
+      "interestCoverage": 17.890625,
+      "debtToEquity": 0.2130585099363965,
+      "equity": 37891,
+      "salesCagr3y": 11,
+      "profitCagr3y": 23,
+      "promoterPct": 51.88,
+      "revenueLatest": 33653,
+      "profitLatest": 3503,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 24775,
+          "profit": 5334
+        },
+        {
+          "year": "FY2022",
+          "revenue": 23455,
+          "profit": 2647
+        },
+        {
+          "year": "FY2023",
+          "revenue": 24855,
+          "profit": 1928
+        },
+        {
+          "year": "FY2024",
+          "revenue": 29002,
+          "profit": 3169
+        },
+        {
+          "year": "FY2025",
+          "revenue": 31724,
+          "profit": 3484
+        },
+        {
+          "year": "FY2026",
+          "revenue": 33653,
+          "profit": 3503
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/AUROPHARMA/consolidated/",
+      "sectorSlug": "pharmaceuticals",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": 1.486,
+      "quotePrice": 1857.2
+    },
+    {
+      "symbol": "MARUTI",
+      "name": "Maruti Suzuki India Ltd",
+      "price": 13526,
+      "weekHigh": 17372,
+      "weekLow": 10984,
+      "marketCapCr": 425198,
+      "pe": 31.7,
+      "bookValue": 3467,
+      "pb": 3.9013556388808768,
+      "dividendYield": 1.03,
+      "roce": 18.9,
+      "roe": 14.3,
+      "roa": 9.86029016657711,
+      "opm": 12,
+      "npm": 8.008029850094918,
+      "financingMargin": null,
+      "interestCoverage": 90.0836820083682,
+      "debtToEquity": 0.0009518832356564262,
+      "equity": 107156,
+      "salesCagr3y": 16,
+      "profitCagr3y": 21,
+      "promoterPct": 58.72,
+      "revenueLatest": 183316,
+      "profitLatest": 14680,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 70372,
+          "profit": 4389
+        },
+        {
+          "year": "FY2022",
+          "revenue": 88330,
+          "profit": 3880
+        },
+        {
+          "year": "FY2023",
+          "revenue": 118410,
+          "profit": 8264
+        },
+        {
+          "year": "FY2024",
+          "revenue": 141858,
+          "profit": 13488
+        },
+        {
+          "year": "FY2025",
+          "revenue": 152913,
+          "profit": 14500
+        },
+        {
+          "year": "FY2026",
+          "revenue": 183316,
+          "profit": 14680
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/MARUTI/consolidated/",
+      "sectorSlug": "automobiles",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.836,
+      "quotePrice": 13526
+    },
+    {
+      "symbol": "M&M",
+      "name": "Mahindra & Mahindra Ltd",
+      "price": 3389,
+      "weekHigh": 3840,
+      "weekLow": 2743,
+      "marketCapCr": 420903,
+      "pe": 21,
+      "bookValue": 787,
+      "pb": 4.306226175349428,
+      "dividendYield": 0.95,
+      "roce": 15.1,
+      "roe": 20.3,
+      "roa": 5.892031108608023,
+      "opm": 19,
+      "npm": 9.37479548326361,
+      "financingMargin": null,
+      "interestCoverage": 3.8556980502554477,
+      "debtToEquity": 1.4708959472378271,
+      "equity": 93097,
+      "salesCagr3y": 18,
+      "profitCagr3y": 23,
+      "promoterPct": 18.39,
+      "revenueLatest": 198639,
+      "profitLatest": 18622,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 74278,
+          "profit": 1512
+        },
+        {
+          "year": "FY2022",
+          "revenue": 90171,
+          "profit": 7253
+        },
+        {
+          "year": "FY2023",
+          "revenue": 121362,
+          "profit": 11374
+        },
+        {
+          "year": "FY2024",
+          "revenue": 139078,
+          "profit": 12270
+        },
+        {
+          "year": "FY2025",
+          "revenue": 159211,
+          "profit": 14073
+        },
+        {
+          "year": "FY2026",
+          "revenue": 198639,
+          "profit": 18622
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/M%26M/consolidated/",
+      "sectorSlug": "automobiles",
+      "lens": "operating",
+      "note": "Consolidated figures include the financial-services arm, so debt and interest are heavier than the vehicle business alone.",
+      "pledgePct": null,
+      "description": null,
+      "changePct": -1.144,
+      "quotePrice": 3389
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "name": "Bajaj Auto Ltd",
+      "price": 10169,
+      "weekHigh": 12470,
+      "weekLow": 8624,
+      "marketCapCr": 279603,
+      "pe": 21.4,
+      "bookValue": 1332,
+      "pb": 7.634384384384385,
+      "dividendYield": 1.45,
+      "roce": 28.2,
+      "roe": 29.2,
+      "roa": 13.747822243024677,
+      "opm": 21,
+      "npm": 16.809474604562435,
+      "financingMargin": null,
+      "interestCoverage": 11.203592814371257,
+      "debtToEquity": 0.5849042027194067,
+      "equity": 38832,
+      "salesCagr3y": 20,
+      "profitCagr3y": 21,
+      "promoterPct": 55.95,
+      "revenueLatest": 62905,
+      "profitLatest": 10574,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 27741,
+          "profit": 4857
+        },
+        {
+          "year": "FY2022",
+          "revenue": 33145,
+          "profit": 6166
+        },
+        {
+          "year": "FY2023",
+          "revenue": 36455,
+          "profit": 6060
+        },
+        {
+          "year": "FY2024",
+          "revenue": 44870,
+          "profit": 7708
+        },
+        {
+          "year": "FY2025",
+          "revenue": 50995,
+          "profit": 7325
+        },
+        {
+          "year": "FY2026",
+          "revenue": 62905,
+          "profit": 10574
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/BAJAJ-AUTO/consolidated/",
+      "sectorSlug": "automobiles",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -1.205,
+      "quotePrice": 10169
+    },
+    {
+      "symbol": "EICHERMOT",
+      "name": "Eicher Motors Ltd",
+      "price": 8125,
+      "weekHigh": 8360,
+      "weekLow": 6439,
+      "marketCapCr": 223110,
+      "pe": 37,
+      "bookValue": 945,
+      "pb": 8.597883597883598,
+      "dividendYield": 1.01,
+      "roce": 30.5,
+      "roe": 24,
+      "roa": 17.14649919164283,
+      "opm": 25,
+      "npm": 23.56032125768968,
+      "financingMargin": null,
+      "interestCoverage": 80.40277777777777,
+      "debtToEquity": 0.020478087649402392,
+      "equity": 25100,
+      "salesCagr3y": 17,
+      "profitCagr3y": 24,
+      "promoterPct": 49.02,
+      "revenueLatest": 23408,
+      "profitLatest": 5515,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 8720,
+          "profit": 1347
+        },
+        {
+          "year": "FY2022",
+          "revenue": 10298,
+          "profit": 1677
+        },
+        {
+          "year": "FY2023",
+          "revenue": 14442,
+          "profit": 2914
+        },
+        {
+          "year": "FY2024",
+          "revenue": 16536,
+          "profit": 4001
+        },
+        {
+          "year": "FY2025",
+          "revenue": 18870,
+          "profit": 4734
+        },
+        {
+          "year": "FY2026",
+          "revenue": 23408,
+          "profit": 5515
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/EICHERMOT/consolidated/",
+      "sectorSlug": "automobiles",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": 0.309,
+      "quotePrice": 8125
+    },
+    {
+      "symbol": "HEROMOTOCO",
+      "name": "Hero MotoCorp Ltd",
+      "price": 5365,
+      "weekHigh": 6390,
+      "weekLow": 4672,
+      "marketCapCr": 107307,
+      "pe": 17.6,
+      "bookValue": 1170,
+      "pb": 4.585470085470085,
+      "dividendYield": 3.44,
+      "roce": 35.2,
+      "roe": 28.1,
+      "roa": 17.266015006128,
+      "opm": 15,
+      "npm": 12.182826770158824,
+      "financingMargin": null,
+      "interestCoverage": 90.5,
+      "debtToEquity": 0.03604645782240526,
+      "equity": 21611,
+      "salesCagr3y": 12,
+      "profitCagr3y": 28,
+      "promoterPct": 34.72,
+      "revenueLatest": 47411,
+      "profitLatest": 5776,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 30959,
+          "profit": 2936
+        },
+        {
+          "year": "FY2022",
+          "revenue": 29551,
+          "profit": 2329
+        },
+        {
+          "year": "FY2023",
+          "revenue": 34158,
+          "profit": 2800
+        },
+        {
+          "year": "FY2024",
+          "revenue": 37789,
+          "profit": 3742
+        },
+        {
+          "year": "FY2025",
+          "revenue": 40923,
+          "profit": 4376
+        },
+        {
+          "year": "FY2026",
+          "revenue": 47411,
+          "profit": 5776
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/HEROMOTOCO/consolidated/",
+      "sectorSlug": "automobiles",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": 0.243,
+      "quotePrice": 5365
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "name": "TVS Motor Company Ltd",
+      "price": 4391.7,
+      "weekHigh": 4636,
+      "weekLow": 3228,
+      "marketCapCr": 208368,
+      "pe": 54.1,
+      "bookValue": 239,
+      "pb": 18.37531380753138,
+      "dividendYield": 0.27,
+      "roce": 17.4,
+      "roe": 33.6,
+      "roa": 5.67449150429238,
+      "opm": 15,
+      "npm": 5.682182985553772,
+      "financingMargin": null,
+      "interestCoverage": 3.7452914798206276,
+      "debtToEquity": 3.4282279142707788,
+      "equity": 9565,
+      "salesCagr3y": 21,
+      "profitCagr3y": 33,
+      "promoterPct": 50.27,
+      "revenueLatest": 56070,
+      "profitLatest": 3186,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 19421,
+          "profit": 608
+        },
+        {
+          "year": "FY2022",
+          "revenue": 24355,
+          "profit": 731
+        },
+        {
+          "year": "FY2023",
+          "revenue": 31974,
+          "profit": 1309
+        },
+        {
+          "year": "FY2024",
+          "revenue": 38779,
+          "profit": 1779
+        },
+        {
+          "year": "FY2025",
+          "revenue": 44089,
+          "profit": 2380
+        },
+        {
+          "year": "FY2026",
+          "revenue": 56070,
+          "profit": 3186
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/TVSMOTOR/consolidated/",
+      "sectorSlug": "automobiles",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.882,
+      "quotePrice": 4391.7
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "name": "Hindustan Unilever Ltd",
+      "price": 2150.2,
+      "weekHigh": 2480,
+      "weekLow": 1758,
+      "marketCapCr": 506031,
+      "pe": 45.2,
+      "bookValue": 208,
+      "pb": 10.337499999999999,
+      "dividendYield": 1.92,
+      "roce": 28.4,
+      "roe": 31,
+      "roa": 18.885600341117158,
+      "opm": 23,
+      "npm": 23.35887572128808,
+      "financingMargin": null,
+      "interestCoverage": 36.68048780487805,
+      "debtToEquity": 0.03032479123494532,
+      "equity": 48739,
+      "salesCagr3y": 2,
+      "profitCagr3y": 14,
+      "promoterPct": 61.9,
+      "revenueLatest": 64468,
+      "profitLatest": 15059,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 47028,
+          "profit": 7999
+        },
+        {
+          "year": "FY2022",
+          "revenue": 52446,
+          "profit": 8892
+        },
+        {
+          "year": "FY2023",
+          "revenue": 60580,
+          "profit": 10143
+        },
+        {
+          "year": "FY2024",
+          "revenue": 61896,
+          "profit": 10282
+        },
+        {
+          "year": "FY2025",
+          "revenue": 61328,
+          "profit": 10671
+        },
+        {
+          "year": "FY2026",
+          "revenue": 64468,
+          "profit": 15059
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/HINDUNILVR/consolidated/",
+      "sectorSlug": "fmcg",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.005,
+      "quotePrice": 2150.2
+    },
+    {
+      "symbol": "ITC",
+      "name": "ITC Ltd",
+      "price": 298.8,
+      "weekHigh": 410,
+      "weekLow": 253,
+      "marketCapCr": 374728,
+      "pe": 19.8,
+      "bookValue": 57,
+      "pb": 5.242105263157895,
+      "dividendYield": 4.88,
+      "roce": 38.9,
+      "roe": 29.3,
+      "roa": 22.44625521962472,
+      "opm": 35,
+      "npm": 26.649591722878736,
+      "financingMargin": null,
+      "interestCoverage": 321.2470588235294,
+      "debtToEquity": 0.03308646061759554,
+      "equity": 72507,
+      "salesCagr3y": 4,
+      "profitCagr3y": 3,
+      "promoterPct": null,
+      "revenueLatest": 78868,
+      "profitLatest": 21018,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 49257,
+          "profit": 13383
+        },
+        {
+          "year": "FY2022",
+          "revenue": 60645,
+          "profit": 15503
+        },
+        {
+          "year": "FY2023",
+          "revenue": 70919,
+          "profit": 19477
+        },
+        {
+          "year": "FY2024",
+          "revenue": 67932,
+          "profit": 20751
+        },
+        {
+          "year": "FY2025",
+          "revenue": 75323,
+          "profit": 35052
+        },
+        {
+          "year": "FY2026",
+          "revenue": 78868,
+          "profit": 21018
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/ITC/consolidated/",
+      "sectorSlug": "fmcg",
+      "lens": "operating",
+      "note": "Cigarettes still contribute a large share of profit, alongside foods, hotels, and paper. The margin is not a pure staples margin.",
+      "pledgePct": null,
+      "description": null,
+      "changePct": -1.549,
+      "quotePrice": 298.8
+    },
+    {
+      "symbol": "BRITANNIA",
+      "name": "Britannia Industries Ltd",
+      "price": 4822.3,
+      "weekHigh": 6271,
+      "weekLow": 4500,
+      "marketCapCr": 116148,
+      "pe": 43.5,
+      "bookValue": 176,
+      "pb": 27.39943181818182,
+      "dividendYield": 1.87,
+      "roce": 56,
+      "roe": 53.5,
+      "roa": 26.073997944501542,
+      "opm": 18,
+      "npm": 13.246658312447787,
+      "financingMargin": null,
+      "interestCoverage": 31.097345132743364,
+      "debtToEquity": 0.2702702702702703,
+      "equity": 5106,
+      "salesCagr3y": 6,
+      "profitCagr3y": 8,
+      "promoterPct": 50.55,
+      "revenueLatest": 19152,
+      "profitLatest": 2537,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 13136,
+          "profit": 1851
+        },
+        {
+          "year": "FY2022",
+          "revenue": 14136,
+          "profit": 1516
+        },
+        {
+          "year": "FY2023",
+          "revenue": 16301,
+          "profit": 2316
+        },
+        {
+          "year": "FY2024",
+          "revenue": 16769,
+          "profit": 2134
+        },
+        {
+          "year": "FY2025",
+          "revenue": 17943,
+          "profit": 2178
+        },
+        {
+          "year": "FY2026",
+          "revenue": 19152,
+          "profit": 2537
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/BRITANNIA/consolidated/",
+      "sectorSlug": "fmcg",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.98,
+      "quotePrice": 4822.3
+    },
+    {
+      "symbol": "DABUR",
+      "name": "Dabur India Ltd",
+      "price": 406.9,
+      "weekHigh": 534,
+      "weekLow": 354,
+      "marketCapCr": 72204,
+      "pe": 35.5,
+      "bookValue": 64.8,
+      "pb": 6.279320987654321,
+      "dividendYield": 2.01,
+      "roce": 20.3,
+      "roe": 17,
+      "roa": 10.692219679633867,
+      "opm": 19,
+      "npm": 14.166603501857045,
+      "financingMargin": null,
+      "interestCoverage": 16.896551724137932,
+      "debtToEquity": 0.11270689202206849,
+      "equity": 11419,
+      "salesCagr3y": 5,
+      "profitCagr3y": 4,
+      "promoterPct": 66.25,
+      "revenueLatest": 13193,
+      "profitLatest": 1869,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 9562,
+          "profit": 1695
+        },
+        {
+          "year": "FY2022",
+          "revenue": 10889,
+          "profit": 1742
+        },
+        {
+          "year": "FY2023",
+          "revenue": 11530,
+          "profit": 1701
+        },
+        {
+          "year": "FY2024",
+          "revenue": 12404,
+          "profit": 1811
+        },
+        {
+          "year": "FY2025",
+          "revenue": 12563,
+          "profit": 1740
+        },
+        {
+          "year": "FY2026",
+          "revenue": 13193,
+          "profit": 1869
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/DABUR/consolidated/",
+      "sectorSlug": "fmcg",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.998,
+      "quotePrice": 406.9
+    },
+    {
+      "symbol": "MARICO",
+      "name": "Marico Ltd",
+      "price": 926.6,
+      "weekHigh": 950,
+      "weekLow": 707,
+      "marketCapCr": 120572,
+      "pe": 59.8,
+      "bookValue": 36.4,
+      "pb": 25.456043956043956,
+      "dividendYield": 0.43,
+      "roce": 47,
+      "roe": 42.9,
+      "roa": 18.22110552763819,
+      "opm": 17,
+      "npm": 13.320108735581515,
+      "financingMargin": null,
+      "interestCoverage": 43.924528301886795,
+      "debtToEquity": 0.1323040380047506,
+      "equity": 4210,
+      "salesCagr3y": 12,
+      "profitCagr3y": 11,
+      "promoterPct": 58.84,
+      "revenueLatest": 13611,
+      "profitLatest": 1813,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 8048,
+          "profit": 1199
+        },
+        {
+          "year": "FY2022",
+          "revenue": 9512,
+          "profit": 1255
+        },
+        {
+          "year": "FY2023",
+          "revenue": 9764,
+          "profit": 1322
+        },
+        {
+          "year": "FY2024",
+          "revenue": 9653,
+          "profit": 1502
+        },
+        {
+          "year": "FY2025",
+          "revenue": 10831,
+          "profit": 1658
+        },
+        {
+          "year": "FY2026",
+          "revenue": 13611,
+          "profit": 1813
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/MARICO/consolidated/",
+      "sectorSlug": "fmcg",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": 0.173,
+      "quotePrice": 926.6
+    },
+    {
+      "symbol": "RELIANCE",
+      "name": "Reliance Industries Ltd",
+      "price": 1337.4,
+      "weekHigh": 1612,
+      "weekLow": 1152,
+      "marketCapCr": 1810247,
+      "pe": 22,
+      "bookValue": 698,
+      "pb": 1.9160458452722064,
+      "dividendYield": 0.44,
+      "roce": 10.3,
+      "roe": 8.91,
+      "roa": 4.397335349058068,
+      "opm": 17,
+      "npm": 9.069503116179508,
+      "financingMargin": null,
+      "interestCoverage": 6.6170873212372046,
+      "debtToEquity": 0.44573963253431853,
+      "equity": 904030,
+      "salesCagr3y": 6,
+      "profitCagr3y": 5,
+      "promoterPct": 50.44,
+      "revenueLatest": 1055780,
+      "profitLatest": 95754,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 466307,
+          "profit": 53739
+        },
+        {
+          "year": "FY2022",
+          "revenue": 694673,
+          "profit": 67845
+        },
+        {
+          "year": "FY2023",
+          "revenue": 876396,
+          "profit": 74088
+        },
+        {
+          "year": "FY2024",
+          "revenue": 899041,
+          "profit": 79020
+        },
+        {
+          "year": "FY2025",
+          "revenue": 962820,
+          "profit": 81309
+        },
+        {
+          "year": "FY2026",
+          "revenue": 1055780,
+          "profit": 95754
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/RELIANCE/consolidated/",
+      "sectorSlug": "energy",
+      "lens": "operating",
+      "note": "A conglomerate placed with energy peers because oil, refining, and fuels still shape the statements. The rank is only against that set.",
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.867,
+      "quotePrice": 1337.4
+    },
+    {
+      "symbol": "ONGC",
+      "name": "Oil & Natural Gas Corpn Ltd",
+      "price": 222.23,
+      "weekHigh": 308,
+      "weekLow": 218,
+      "marketCapCr": 279408,
+      "pe": 5.63,
+      "bookValue": 318,
+      "pb": 0.6988364779874213,
+      "dividendYield": 5.96,
+      "roce": 14.2,
+      "roe": 11.6,
+      "roa": 6.338196695018597,
+      "opm": 17,
+      "npm": 8.180717408483842,
+      "financingMargin": null,
+      "interestCoverage": 7.91465193030931,
+      "debtToEquity": 0.46888382001678464,
+      "equity": 371768,
+      "salesCagr3y": -1,
+      "profitCagr3y": 1,
+      "promoterPct": 58.89,
+      "revenueLatest": 608663,
+      "profitLatest": 49793,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 303849,
+          "profit": 21360
+        },
+        {
+          "year": "FY2022",
+          "revenue": 491246,
+          "profit": 49294
+        },
+        {
+          "year": "FY2023",
+          "revenue": 632291,
+          "profit": 32778
+        },
+        {
+          "year": "FY2024",
+          "revenue": 601581,
+          "profit": 55273
+        },
+        {
+          "year": "FY2025",
+          "revenue": 612064,
+          "profit": 38329
+        },
+        {
+          "year": "FY2026",
+          "revenue": 608663,
+          "profit": 49793
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/ONGC/consolidated/",
+      "sectorSlug": "energy",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": 0.557,
+      "quotePrice": 222.23
+    },
+    {
+      "symbol": "BPCL",
+      "name": "Bharat Petroleum Corporation Ltd",
+      "price": 289.35,
+      "weekHigh": 392,
+      "weekLow": 267,
+      "marketCapCr": 125556,
+      "pe": 8.94,
+      "bookValue": 234,
+      "pb": 1.2365384615384616,
+      "dividendYield": 6.04,
+      "roce": 25.6,
+      "roe": 28.8,
+      "roa": 10.394745310036361,
+      "opm": 9,
+      "npm": 5.676935513632729,
+      "financingMargin": null,
+      "interestCoverage": 13.952590585844904,
+      "debtToEquity": 0.5433109382955147,
+      "equity": 100171,
+      "salesCagr3y": -1,
+      "profitCagr3y": 107,
+      "promoterPct": 52.98,
+      "revenueLatest": 455228,
+      "profitLatest": 25843,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 230171,
+          "profit": 17320
+        },
+        {
+          "year": "FY2022",
+          "revenue": 346791,
+          "profit": 11682
+        },
+        {
+          "year": "FY2023",
+          "revenue": 473187,
+          "profit": 2131
+        },
+        {
+          "year": "FY2024",
+          "revenue": 448083,
+          "profit": 26859
+        },
+        {
+          "year": "FY2025",
+          "revenue": 440272,
+          "profit": 13337
+        },
+        {
+          "year": "FY2026",
+          "revenue": 455228,
+          "profit": 25843
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/BPCL/consolidated/",
+      "sectorSlug": "energy",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.55,
+      "quotePrice": 289.35
+    },
+    {
+      "symbol": "IOC",
+      "name": "Indian Oil Corporation Ltd",
+      "price": 141.09,
+      "weekHigh": 189,
+      "weekLow": 125,
+      "marketCapCr": 199109,
+      "pe": 4.19,
+      "bookValue": 165,
+      "pb": 0.8550909090909091,
+      "dividendYield": 5.91,
+      "roce": 18.7,
+      "roe": 20.5,
+      "roa": 8.251031449772551,
+      "opm": 10,
+      "npm": 5.568098519278698,
+      "financingMargin": null,
+      "interestCoverage": 9.230069427819009,
+      "debtToEquity": 0.6005065643819641,
+      "equity": 219518,
+      "salesCagr3y": -2,
+      "profitCagr3y": 62,
+      "promoterPct": 51.5,
+      "revenueLatest": 784415,
+      "profitLatest": 43677,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 363950,
+          "profit": 21762
+        },
+        {
+          "year": "FY2022",
+          "revenue": 589336,
+          "profit": 25727
+        },
+        {
+          "year": "FY2023",
+          "revenue": 841756,
+          "profit": 11704
+        },
+        {
+          "year": "FY2024",
+          "revenue": 776352,
+          "profit": 43161
+        },
+        {
+          "year": "FY2025",
+          "revenue": 758106,
+          "profit": 13789
+        },
+        {
+          "year": "FY2026",
+          "revenue": 784415,
+          "profit": 43677
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/IOC/consolidated/",
+      "sectorSlug": "energy",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.035,
+      "quotePrice": 141.09
+    },
+    {
+      "symbol": "NTPC",
+      "name": "NTPC Ltd",
+      "price": 324.8,
+      "weekHigh": 414,
+      "weekLow": 292,
+      "marketCapCr": 314851,
+      "pe": 10.6,
+      "bookValue": 220,
+      "pb": 1.4763636363636363,
+      "dividendYield": 2.74,
+      "roce": 8.92,
+      "roe": 15.1,
+      "roa": 4.932651913717091,
+      "opm": 30,
+      "npm": 14.700216132561303,
+      "financingMargin": null,
+      "interestCoverage": 4.0169552930947034,
+      "debtToEquity": 1.3338435642004962,
+      "equity": 203176,
+      "salesCagr3y": 2,
+      "profitCagr3y": 20,
+      "promoterPct": 51.1,
+      "revenueLatest": 187385,
+      "profitLatest": 27546,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 111531,
+          "profit": 14969
+        },
+        {
+          "year": "FY2022",
+          "revenue": 132669,
+          "profit": 16960
+        },
+        {
+          "year": "FY2023",
+          "revenue": 176207,
+          "profit": 17121
+        },
+        {
+          "year": "FY2024",
+          "revenue": 178525,
+          "profit": 21332
+        },
+        {
+          "year": "FY2025",
+          "revenue": 188138,
+          "profit": 23953
+        },
+        {
+          "year": "FY2026",
+          "revenue": 187385,
+          "profit": 27546
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/NTPC/consolidated/",
+      "sectorSlug": "energy",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.062,
+      "quotePrice": 324.8
+    },
+    {
+      "symbol": "POWERGRID",
+      "name": "Power Grid Corporation of India Ltd",
+      "price": 265.7,
+      "weekHigh": 325,
+      "weekLow": 242,
+      "marketCapCr": 246885,
+      "pe": 15.2,
+      "bookValue": 115,
+      "pb": 2.3104347826086955,
+      "dividendYield": 3.37,
+      "roce": 9.1,
+      "roe": 15.3,
+      "roa": 5.40529534332856,
+      "opm": 70,
+      "npm": 34.08298204694755,
+      "financingMargin": null,
+      "interestCoverage": 3.886245265151515,
+      "debtToEquity": 1.4734312496268434,
+      "equity": 100494,
+      "salesCagr3y": 1,
+      "profitCagr3y": -2,
+      "promoterPct": 51.34,
+      "revenueLatest": 46733,
+      "profitLatest": 15928,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 39640,
+          "profit": 12036
+        },
+        {
+          "year": "FY2022",
+          "revenue": 41622,
+          "profit": 16824
+        },
+        {
+          "year": "FY2023",
+          "revenue": 45581,
+          "profit": 15417
+        },
+        {
+          "year": "FY2024",
+          "revenue": 45843,
+          "profit": 15573
+        },
+        {
+          "year": "FY2025",
+          "revenue": 45792,
+          "profit": 15521
+        },
+        {
+          "year": "FY2026",
+          "revenue": 46733,
+          "profit": 15928
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/POWERGRID/consolidated/",
+      "sectorSlug": "energy",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.113,
+      "quotePrice": 265.7
+    },
+    {
+      "symbol": "TATAPOWER",
+      "name": "Tata Power Company Ltd",
+      "price": 325.8,
+      "weekHigh": 465,
+      "weekLow": 319,
+      "marketCapCr": 104296,
+      "pe": 24.4,
+      "bookValue": 130,
+      "pb": 2.5061538461538464,
+      "dividendYield": 0.77,
+      "roce": 10.5,
+      "roe": 10.2,
+      "roa": 2.931875988176256,
+      "opm": 21,
+      "npm": 8.198113056432108,
+      "financingMargin": null,
+      "interestCoverage": 2.5244435990108425,
+      "debtToEquity": 1.9291831357048748,
+      "equity": 39468,
+      "salesCagr3y": 4,
+      "profitCagr3y": 6,
+      "promoterPct": 46.86,
+      "revenueLatest": 62429,
+      "profitLatest": 5118,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 32703,
+          "profit": 1439
+        },
+        {
+          "year": "FY2022",
+          "revenue": 42816,
+          "profit": 2156
+        },
+        {
+          "year": "FY2023",
+          "revenue": 55109,
+          "profit": 3810
+        },
+        {
+          "year": "FY2024",
+          "revenue": 61449,
+          "profit": 4280
+        },
+        {
+          "year": "FY2025",
+          "revenue": 65478,
+          "profit": 4775
+        },
+        {
+          "year": "FY2026",
+          "revenue": 62429,
+          "profit": 5118
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/TATAPOWER/consolidated/",
+      "sectorSlug": "energy",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.245,
+      "quotePrice": 325.8
+    },
+    {
+      "symbol": "TATASTEEL",
+      "name": "Tata Steel Ltd",
+      "price": 160.34,
+      "weekHigh": 224,
+      "weekLow": 157,
+      "marketCapCr": 200485,
+      "pe": 16.8,
+      "bookValue": 83.1,
+      "pb": 1.9294825511432012,
+      "dividendYield": 2.45,
+      "roce": 12.5,
+      "roe": 11.7,
+      "roa": 3.671315110534037,
+      "opm": 15,
+      "npm": 4.6894115619884555,
+      "financingMargin": null,
+      "interestCoverage": 4.793079391656202,
+      "debtToEquity": 0.9042254348272926,
+      "equity": 102167,
+      "salesCagr3y": -2,
+      "profitCagr3y": 10,
+      "promoterPct": 32.94,
+      "revenueLatest": 232140,
+      "profitLatest": 10886,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 156477,
+          "profit": 8190
+        },
+        {
+          "year": "FY2022",
+          "revenue": 243959,
+          "profit": 41749
+        },
+        {
+          "year": "FY2023",
+          "revenue": 243353,
+          "profit": 8075
+        },
+        {
+          "year": "FY2024",
+          "revenue": 229171,
+          "profit": -4910
+        },
+        {
+          "year": "FY2025",
+          "revenue": 218543,
+          "profit": 3174
+        },
+        {
+          "year": "FY2026",
+          "revenue": 232140,
+          "profit": 10886
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/TATASTEEL/consolidated/",
+      "sectorSlug": "metals",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.657,
+      "quotePrice": 160.34
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "name": "JSW Steel Ltd",
+      "price": 1308.6,
+      "weekHigh": 1370,
+      "weekLow": 1073,
+      "marketCapCr": 319560,
+      "pe": 20.4,
+      "bookValue": 463,
+      "pb": 2.826349892008639,
+      "dividendYield": 0.54,
+      "roce": 11,
+      "roe": 10.2,
+      "roa": 9.459389300521401,
+      "opm": 16,
+      "npm": 13.753167628187848,
+      "financingMargin": null,
+      "interestCoverage": 3.2370907492858714,
+      "debtToEquity": 0.9925739358140185,
+      "equity": 100053,
+      "salesCagr3y": 4,
+      "profitCagr3y": 35,
+      "promoterPct": 44.29,
+      "revenueLatest": 185470,
+      "profitLatest": 25508,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 79839,
+          "profit": 7873
+        },
+        {
+          "year": "FY2022",
+          "revenue": 146371,
+          "profit": 20938
+        },
+        {
+          "year": "FY2023",
+          "revenue": 165960,
+          "profit": 4139
+        },
+        {
+          "year": "FY2024",
+          "revenue": 175006,
+          "profit": 8973
+        },
+        {
+          "year": "FY2025",
+          "revenue": 168824,
+          "profit": 3491
+        },
+        {
+          "year": "FY2026",
+          "revenue": 185470,
+          "profit": 25508
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/JSWSTEEL/consolidated/",
+      "sectorSlug": "metals",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -1.051,
+      "quotePrice": 1308.6
+    },
+    {
+      "symbol": "HINDALCO",
+      "name": "Hindalco Industries Ltd",
+      "price": 910.6,
+      "weekHigh": 1179,
+      "weekLow": 803,
+      "marketCapCr": 204543,
+      "pe": 8.77,
+      "bookValue": 710,
+      "pb": 1.2825352112676056,
+      "dividendYield": 0.54,
+      "roce": 13.2,
+      "roe": 13,
+      "roa": 3.885041531154894,
+      "opm": 13,
+      "npm": 4.870446345437617,
+      "financingMargin": null,
+      "interestCoverage": 10.022988505747126,
+      "debtToEquity": 0.7260420403710565,
+      "equity": 136583,
+      "salesCagr3y": 7,
+      "profitCagr3y": 19,
+      "promoterPct": 34.67,
+      "revenueLatest": 274944,
+      "profitLatest": 13391,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 132008,
+          "profit": 3483
+        },
+        {
+          "year": "FY2022",
+          "revenue": 195059,
+          "profit": 13730
+        },
+        {
+          "year": "FY2023",
+          "revenue": 223202,
+          "profit": 10097
+        },
+        {
+          "year": "FY2024",
+          "revenue": 215962,
+          "profit": 10155
+        },
+        {
+          "year": "FY2025",
+          "revenue": 238496,
+          "profit": 16002
+        },
+        {
+          "year": "FY2026",
+          "revenue": 274944,
+          "profit": 13391
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/HINDALCO/consolidated/",
+      "sectorSlug": "metals",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -1.172,
+      "quotePrice": 910.6
+    },
+    {
+      "symbol": "VEDL",
+      "name": "Vedanta Ltd",
+      "price": 239.53,
+      "weekHigh": 361,
+      "weekLow": 182,
+      "marketCapCr": 93673,
+      "pe": 7.17,
+      "bookValue": 32.6,
+      "pb": 7.347546012269938,
+      "dividendYield": 14.2,
+      "roce": 16.1,
+      "roe": 38.2,
+      "roa": 10.802760093150992,
+      "opm": 30,
+      "npm": 31.9951043512628,
+      "financingMargin": null,
+      "interestCoverage": 8.229676961306355,
+      "debtToEquity": 0.6635583662289535,
+      "equity": 49652,
+      "salesCagr3y": -19,
+      "profitCagr3y": 17,
+      "promoterPct": 54.72,
+      "revenueLatest": 78437,
+      "profitLatest": 25096,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 88021,
+          "profit": 15032
+        },
+        {
+          "year": "FY2022",
+          "revenue": 132732,
+          "profit": 23710
+        },
+        {
+          "year": "FY2023",
+          "revenue": 147308,
+          "profit": 14503
+        },
+        {
+          "year": "FY2024",
+          "revenue": 143727,
+          "profit": 7539
+        },
+        {
+          "year": "FY2025",
+          "revenue": 62717,
+          "profit": 20535
+        },
+        {
+          "year": "FY2026",
+          "revenue": 78437,
+          "profit": 25096
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/VEDL/consolidated/",
+      "sectorSlug": "metals",
+      "lens": "operating",
+      "note": "Several commodities sit in one group. Leverage and any promoter pledge matter more here than a single year's margin.",
+      "pledgePct": null,
+      "description": null,
+      "changePct": 0.264,
+      "quotePrice": 239.53
+    },
+    {
+      "symbol": "NMDC",
+      "name": "NMDC Ltd",
+      "price": 67.02,
+      "weekHigh": 97.5,
+      "weekLow": 65.2,
+      "marketCapCr": 58967,
+      "pe": 7.94,
+      "bookValue": 41.9,
+      "pb": 1.5995226730310261,
+      "dividendYield": 5.17,
+      "roce": 27.6,
+      "roe": 23.4,
+      "roa": 15.418046357615895,
+      "opm": 29,
+      "npm": 23.229709082972157,
+      "financingMargin": null,
+      "interestCoverage": 76.52892561983471,
+      "debtToEquity": 0.18809817391814926,
+      "equity": 34062,
+      "salesCagr3y": 22,
+      "profitCagr3y": 17,
+      "promoterPct": 60.79,
+      "revenueLatest": 32071,
+      "profitLatest": 7450,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 15370,
+          "profit": 6276
+        },
+        {
+          "year": "FY2022",
+          "revenue": 25965,
+          "profit": 9429
+        },
+        {
+          "year": "FY2023",
+          "revenue": 17667,
+          "profit": 5601
+        },
+        {
+          "year": "FY2024",
+          "revenue": 21308,
+          "profit": 5567
+        },
+        {
+          "year": "FY2025",
+          "revenue": 23906,
+          "profit": 6520
+        },
+        {
+          "year": "FY2026",
+          "revenue": 32071,
+          "profit": 7450
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/NMDC/consolidated/",
+      "sectorSlug": "metals",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -1.802,
+      "quotePrice": 67.02
+    },
+    {
+      "symbol": "SAIL",
+      "name": "Steel Authority of India Ltd",
+      "price": 158.36,
+      "weekHigh": 210,
+      "weekLow": 124,
+      "marketCapCr": 65551,
+      "pe": 10.9,
+      "bookValue": 151,
+      "pb": 1.0487417218543047,
+      "dividendYield": 1.46,
+      "roce": 7.92,
+      "roe": 6.57,
+      "roa": 2.476068827813014,
+      "opm": 11,
+      "npm": 3.0439216323289204,
+      "financingMargin": null,
+      "interestCoverage": 5.6158480074142725,
+      "debtToEquity": 0.5289946318510172,
+      "equity": 60356,
+      "salesCagr3y": 2,
+      "profitCagr3y": 26,
+      "promoterPct": 65,
+      "revenueLatest": 110811,
+      "profitLatest": 3373,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 69114,
+          "profit": 4148
+        },
+        {
+          "year": "FY2022",
+          "revenue": 103477,
+          "profit": 12243
+        },
+        {
+          "year": "FY2023",
+          "revenue": 104448,
+          "profit": 2177
+        },
+        {
+          "year": "FY2024",
+          "revenue": 105378,
+          "profit": 3067
+        },
+        {
+          "year": "FY2025",
+          "revenue": 102479,
+          "profit": 2372
+        },
+        {
+          "year": "FY2026",
+          "revenue": 110811,
+          "profit": 3373
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/SAIL/consolidated/",
+      "sectorSlug": "metals",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -2.035,
+      "quotePrice": 158.36
+    },
+    {
+      "symbol": "NATIONALUM",
+      "name": "National Aluminium Company Ltd",
+      "price": 304.2,
+      "weekHigh": 445,
+      "weekLow": 259,
+      "marketCapCr": 55953,
+      "pe": 7.82,
+      "bookValue": 136,
+      "pb": 2.236764705882353,
+      "dividendYield": 3.74,
+      "roce": 39.6,
+      "roe": 29.4,
+      "roa": 21.83921036769138,
+      "opm": 44,
+      "npm": 32.48893123353696,
+      "financingMargin": null,
+      "interestCoverage": 79.28,
+      "debtToEquity": 0.002777392028884877,
+      "equity": 21603,
+      "salesCagr3y": 8,
+      "profitCagr3y": 59,
+      "promoterPct": 51.28,
+      "revenueLatest": 17843,
+      "profitLatest": 5797,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 8956,
+          "profit": 1299
+        },
+        {
+          "year": "FY2022",
+          "revenue": 14181,
+          "profit": 2951
+        },
+        {
+          "year": "FY2023",
+          "revenue": 14257,
+          "profit": 1435
+        },
+        {
+          "year": "FY2024",
+          "revenue": 13149,
+          "profit": 1988
+        },
+        {
+          "year": "FY2025",
+          "revenue": 16788,
+          "profit": 5268
+        },
+        {
+          "year": "FY2026",
+          "revenue": 17843,
+          "profit": 5797
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/NATIONALUM/consolidated/",
+      "sectorSlug": "metals",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.115,
+      "quotePrice": 304.2
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "name": "Bajaj Finance Ltd",
+      "price": 1082,
+      "weekHigh": 1178,
+      "weekLow": 788,
+      "marketCapCr": 684731,
+      "pe": 31.3,
+      "bookValue": 198,
+      "pb": 5.4646464646464645,
+      "dividendYield": 0.5,
+      "roce": 10.9,
+      "roe": 18.2,
+      "roa": 3.4524387804668972,
+      "opm": null,
+      "npm": 23.579923156675,
+      "financingMargin": 33,
+      "interestCoverage": null,
+      "debtToEquity": 3.8168054105737768,
+      "equity": 113999,
+      "salesCagr3y": 26,
+      "profitCagr3y": 19,
+      "promoterPct": 54.67,
+      "revenueLatest": 81985,
+      "profitLatest": 19332,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 26673,
+          "profit": 4420
+        },
+        {
+          "year": "FY2022",
+          "revenue": 31633,
+          "profit": 7028
+        },
+        {
+          "year": "FY2023",
+          "revenue": 41411,
+          "profit": 11508
+        },
+        {
+          "year": "FY2024",
+          "revenue": 54972,
+          "profit": 14451
+        },
+        {
+          "year": "FY2025",
+          "revenue": 68832,
+          "profit": 16779
+        },
+        {
+          "year": "FY2026",
+          "revenue": 81985,
+          "profit": 19332
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/BAJFINANCE/consolidated/",
+      "sectorSlug": "nbfc",
+      "lens": "nbfc",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.258,
+      "quotePrice": 1082
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "name": "Cholamandalam Investment & Finance Company Ltd",
+      "price": 1754.1,
+      "weekHigh": 1952,
+      "weekLow": 1299,
+      "marketCapCr": 150273,
+      "pe": 24.2,
+      "bookValue": 403,
+      "pb": 4.352605459057072,
+      "dividendYield": 0.11,
+      "roce": 9.71,
+      "roe": 19.4,
+      "roa": 2.132019816824745,
+      "opm": null,
+      "npm": 16.815552699228792,
+      "financingMargin": 22,
+      "interestCoverage": null,
+      "debtToEquity": 6.929870641539169,
+      "equity": 30458,
+      "salesCagr3y": 34,
+      "profitCagr3y": 25,
+      "promoterPct": 48.93,
+      "revenueLatest": 31120,
+      "profitLatest": 5233,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 9583,
+          "profit": 1521
+        },
+        {
+          "year": "FY2022",
+          "revenue": 10148,
+          "profit": 2154
+        },
+        {
+          "year": "FY2023",
+          "revenue": 12884,
+          "profit": 2665
+        },
+        {
+          "year": "FY2024",
+          "revenue": 19163,
+          "profit": 3420
+        },
+        {
+          "year": "FY2025",
+          "revenue": 25890,
+          "profit": 4263
+        },
+        {
+          "year": "FY2026",
+          "revenue": 31120,
+          "profit": 5233
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/CHOLAFIN/consolidated/",
+      "sectorSlug": "nbfc",
+      "lens": "nbfc",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -1.344,
+      "quotePrice": 1754.1
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "name": "Shriram Finance Ltd",
+      "price": 913.9,
+      "weekHigh": 1154,
+      "weekLow": 810,
+      "marketCapCr": 215030,
+      "pe": 16.8,
+      "bookValue": 474,
+      "pb": 1.9280590717299577,
+      "dividendYield": 1.17,
+      "roce": 11.5,
+      "roe": 16.4,
+      "roa": 3.119097627382341,
+      "opm": null,
+      "npm": 20.824763685467953,
+      "financingMargin": 29,
+      "interestCoverage": null,
+      "debtToEquity": 3.8030886859431416,
+      "equity": 65918,
+      "salesCagr3y": 16,
+      "profitCagr3y": 19,
+      "promoterPct": 20.3,
+      "revenueLatest": 48135,
+      "profitLatest": 10024,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 17422,
+          "profit": 2499
+        },
+        {
+          "year": "FY2022",
+          "revenue": 19255,
+          "profit": 2721
+        },
+        {
+          "year": "FY2023",
+          "revenue": 30492,
+          "profit": 6020
+        },
+        {
+          "year": "FY2024",
+          "revenue": 36388,
+          "profit": 7399
+        },
+        {
+          "year": "FY2025",
+          "revenue": 43941,
+          "profit": 9576
+        },
+        {
+          "year": "FY2026",
+          "revenue": 48135,
+          "profit": 10024
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/SHRIRAMFIN/consolidated/",
+      "sectorSlug": "nbfc",
+      "lens": "nbfc",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.76,
+      "quotePrice": 913.9
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "name": "Muthoot Finance Ltd",
+      "price": 2514.8,
+      "weekHigh": 4150,
+      "weekLow": 2303,
+      "marketCapCr": 100969,
+      "pe": 8.25,
+      "bookValue": 1094,
+      "pb": 2.2987202925045707,
+      "dividendYield": 1.18,
+      "roce": 15.8,
+      "roe": 30.9,
+      "roa": 5.419449113789527,
+      "opm": null,
+      "npm": 33.98699093210292,
+      "financingMargin": 46,
+      "interestCoverage": null,
+      "debtToEquity": 3.8795297725530284,
+      "equity": 39130,
+      "salesCagr3y": 38,
+      "profitCagr3y": 43,
+      "promoterPct": 73.35,
+      "revenueLatest": 31209,
+      "profitLatest": 10607,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 11535,
+          "profit": 3819
+        },
+        {
+          "year": "FY2022",
+          "revenue": 12186,
+          "profit": 4031
+        },
+        {
+          "year": "FY2023",
+          "revenue": 11898,
+          "profit": 3670
+        },
+        {
+          "year": "FY2024",
+          "revenue": 15062,
+          "profit": 4468
+        },
+        {
+          "year": "FY2025",
+          "revenue": 20214,
+          "profit": 5352
+        },
+        {
+          "year": "FY2026",
+          "revenue": 31209,
+          "profit": 10607
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/MUTHOOTFIN/consolidated/",
+      "sectorSlug": "nbfc",
+      "lens": "nbfc",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": 1.155,
+      "quotePrice": 2514.8
+    },
+    {
+      "symbol": "MANAPPURAM",
+      "name": "Manappuram Finance Ltd",
+      "price": 264.6,
+      "weekHigh": 382,
+      "weekLow": 245,
+      "marketCapCr": 24855,
+      "pe": 12.8,
+      "bookValue": 184,
+      "pb": 1.4380434782608698,
+      "dividendYield": 0.76,
+      "roce": 8.25,
+      "roe": 6.97,
+      "roa": 1.3318311672635095,
+      "opm": null,
+      "npm": 10.442738458302662,
+      "financingMargin": 16,
+      "interestCoverage": null,
+      "debtToEquity": 3.6033268955205284,
+      "equity": 16051,
+      "salesCagr3y": 12,
+      "profitCagr3y": -13,
+      "promoterPct": 41.66,
+      "revenueLatest": 9509,
+      "profitLatest": 993,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 6331,
+          "profit": 1725
+        },
+        {
+          "year": "FY2022",
+          "revenue": 6061,
+          "profit": 1329
+        },
+        {
+          "year": "FY2023",
+          "revenue": 6700,
+          "profit": 1500
+        },
+        {
+          "year": "FY2024",
+          "revenue": 8848,
+          "profit": 2197
+        },
+        {
+          "year": "FY2025",
+          "revenue": 10012,
+          "profit": 1204
+        },
+        {
+          "year": "FY2026",
+          "revenue": 9509,
+          "profit": 993
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/MANAPPURAM/consolidated/",
+      "sectorSlug": "nbfc",
+      "lens": "nbfc",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": 1.671,
+      "quotePrice": 264.6
+    },
+    {
+      "symbol": "PFC",
+      "name": "Power Finance Corporation Ltd",
+      "price": 321.2,
+      "weekHigh": 486,
+      "weekLow": 310,
+      "marketCapCr": 106065,
+      "pe": 4.07,
+      "bookValue": 445,
+      "pb": 0.7217977528089887,
+      "dividendYield": 5.75,
+      "roce": 9.71,
+      "roe": 20.7,
+      "roa": 2.70171680544184,
+      "opm": null,
+      "npm": 29.12516240796882,
+      "financingMargin": 37,
+      "interestCoverage": null,
+      "debtToEquity": 7.620769074446225,
+      "equity": 132861,
+      "salesCagr3y": 14,
+      "profitCagr3y": 18,
+      "promoterPct": 55.99,
+      "revenueLatest": 115450,
+      "profitLatest": 33625,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 71656,
+          "profit": 15716
+        },
+        {
+          "year": "FY2022",
+          "revenue": 76262,
+          "profit": 18768
+        },
+        {
+          "year": "FY2023",
+          "revenue": 77568,
+          "profit": 21179
+        },
+        {
+          "year": "FY2024",
+          "revenue": 91508,
+          "profit": 26461
+        },
+        {
+          "year": "FY2025",
+          "revenue": 106502,
+          "profit": 30514
+        },
+        {
+          "year": "FY2026",
+          "revenue": 115450,
+          "profit": 33625
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/PFC/consolidated/",
+      "sectorSlug": "nbfc",
+      "lens": "nbfc",
+      "note": "A government-backed infrastructure lender. High borrowings are structural and are scored only against other NBFCs.",
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.249,
+      "quotePrice": 321.2
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "name": "UltraTech Cement Ltd",
+      "price": 12094,
+      "weekHigh": 13110,
+      "weekLow": 10325,
+      "marketCapCr": 356437,
+      "pe": 40,
+      "bookValue": 2497,
+      "pb": 4.8434120945134165,
+      "dividendYield": 1.96,
+      "roce": 12.7,
+      "roe": 11.1,
+      "roa": 5.794147825779287,
+      "opm": 19,
+      "npm": 9.250723065798988,
+      "financingMargin": null,
+      "interestCoverage": 9.083333333333334,
+      "debtToEquity": 0.3100203591564001,
+      "equity": 76624,
+      "salesCagr3y": 12,
+      "profitCagr3y": 17,
+      "promoterPct": 58.48,
+      "revenueLatest": 88512,
+      "profitLatest": 8188,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 44726,
+          "profit": 5462
+        },
+        {
+          "year": "FY2022",
+          "revenue": 52599,
+          "profit": 7334
+        },
+        {
+          "year": "FY2023",
+          "revenue": 63240,
+          "profit": 5073
+        },
+        {
+          "year": "FY2024",
+          "revenue": 70908,
+          "profit": 7004
+        },
+        {
+          "year": "FY2025",
+          "revenue": 75955,
+          "profit": 6040
+        },
+        {
+          "year": "FY2026",
+          "revenue": 88512,
+          "profit": 8188
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/ULTRACEMCO/consolidated/",
+      "sectorSlug": "cement",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -2.467,
+      "quotePrice": 12094
+    },
+    {
+      "symbol": "SHREECEM",
+      "name": "Shree Cement Ltd",
+      "price": 24595,
+      "weekHigh": 28090,
+      "weekLow": 21355,
+      "marketCapCr": 88925,
+      "pe": 56.2,
+      "bookValue": 6614,
+      "pb": 3.7186271545207137,
+      "dividendYield": 0.6,
+      "roce": 10.3,
+      "roe": 7.62,
+      "roa": 5.56156194352582,
+      "opm": 22,
+      "npm": 8.35123907749606,
+      "financingMargin": null,
+      "interestCoverage": 21.87735849056604,
+      "debtToEquity": 0.08028538273090643,
+      "equity": 23267,
+      "salesCagr3y": 5,
+      "profitCagr3y": 11,
+      "promoterPct": 62.56,
+      "revenueLatest": 20943,
+      "profitLatest": 1749,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 13560,
+          "profit": 2290
+        },
+        {
+          "year": "FY2022",
+          "revenue": 15010,
+          "profit": 2337
+        },
+        {
+          "year": "FY2023",
+          "revenue": 17852,
+          "profit": 1269
+        },
+        {
+          "year": "FY2024",
+          "revenue": 20404,
+          "profit": 2396
+        },
+        {
+          "year": "FY2025",
+          "revenue": 19283,
+          "profit": 1124
+        },
+        {
+          "year": "FY2026",
+          "revenue": 20943,
+          "profit": 1749
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/SHREECEM/consolidated/",
+      "sectorSlug": "cement",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -1.777,
+      "quotePrice": 24595
+    },
+    {
+      "symbol": "AMBUJACEM",
+      "name": "Ambuja Cements Ltd",
+      "price": 370.8,
+      "weekHigh": 573,
+      "weekLow": 341,
+      "marketCapCr": 92149,
+      "pe": 30.5,
+      "bookValue": 240,
+      "pb": 1.5450000000000002,
+      "dividendYield": 0.53,
+      "roce": 5.61,
+      "roe": 8.85,
+      "roa": 6.293120771652489,
+      "opm": 16,
+      "npm": 13.865112160566706,
+      "financingMargin": null,
+      "interestCoverage": 29.361607142857142,
+      "debtToEquity": 0.014592144506040744,
+      "equity": 59347,
+      "salesCagr3y": 9,
+      "profitCagr3y": 31,
+      "promoterPct": 67.33,
+      "revenueLatest": 40656,
+      "profitLatest": 5637,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2024",
+          "revenue": 33160,
+          "profit": 4735
+        },
+        {
+          "year": "FY2025",
+          "revenue": 35336,
+          "profit": 5294
+        },
+        {
+          "year": "FY2026",
+          "revenue": 40656,
+          "profit": 5637
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/AMBUJACEM/consolidated/",
+      "sectorSlug": "cement",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -2.139,
+      "quotePrice": 370.8
+    },
+    {
+      "symbol": "ACC",
+      "name": "ACC Ltd",
+      "price": 1204.6,
+      "weekHigh": 1847,
+      "weekLow": 1115,
+      "marketCapCr": 22634,
+      "pe": 24.6,
+      "bookValue": 1101,
+      "pb": 1.0940962761126247,
+      "dividendYield": 0.62,
+      "roce": 11.2,
+      "roe": 10.9,
+      "roa": 7.763851044504995,
+      "opm": 11,
+      "npm": 8.231261073877205,
+      "financingMargin": null,
+      "interestCoverage": 26.410714285714285,
+      "debtToEquity": 0.02087489659870566,
+      "equity": 20551,
+      "salesCagr3y": 13,
+      "profitCagr3y": 42,
+      "promoterPct": 56.69,
+      "revenueLatest": 25962,
+      "profitLatest": 2137,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2024",
+          "revenue": 19959,
+          "profit": 2335
+        },
+        {
+          "year": "FY2025",
+          "revenue": 21762,
+          "profit": 2402
+        },
+        {
+          "year": "FY2026",
+          "revenue": 25962,
+          "profit": 2137
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/ACC/consolidated/",
+      "sectorSlug": "cement",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.979,
+      "quotePrice": 1204.6
+    },
+    {
+      "symbol": "DALBHARAT",
+      "name": "Dalmia Bharat Ltd",
+      "price": 1465.7,
+      "weekHigh": 2260,
+      "weekLow": 1319,
+      "marketCapCr": 27502,
+      "pe": 28.1,
+      "bookValue": 952,
+      "pb": 1.5396008403361345,
+      "dividendYield": 0.61,
+      "roce": 7.59,
+      "roe": 6.11,
+      "roa": 3.4787576295138156,
+      "opm": 21,
+      "npm": 7.815455282356119,
+      "financingMargin": null,
+      "interestCoverage": 6.422916666666667,
+      "debtToEquity": 0.4119250236386896,
+      "equity": 17979,
+      "salesCagr3y": 3,
+      "profitCagr3y": -1,
+      "promoterPct": 55.84,
+      "revenueLatest": 14804,
+      "profitLatest": 1157,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 10110,
+          "profit": 1183
+        },
+        {
+          "year": "FY2022",
+          "revenue": 11286,
+          "profit": 845
+        },
+        {
+          "year": "FY2023",
+          "revenue": 13552,
+          "profit": 1079
+        },
+        {
+          "year": "FY2024",
+          "revenue": 14691,
+          "profit": 853
+        },
+        {
+          "year": "FY2025",
+          "revenue": 13980,
+          "profit": 699
+        },
+        {
+          "year": "FY2026",
+          "revenue": 14804,
+          "profit": 1157
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/DALBHARAT/consolidated/",
+      "sectorSlug": "cement",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.799,
+      "quotePrice": 1465.7
+    },
+    {
+      "symbol": "RAMCOCEM",
+      "name": "The Ramco Cements Ltd",
+      "price": 801.6,
+      "weekHigh": 1214,
+      "weekLow": 659,
+      "marketCapCr": 18927,
+      "pe": 126,
+      "bookValue": 343,
+      "pb": 2.3370262390670553,
+      "dividendYield": 0.31,
+      "roce": 6.13,
+      "roe": 3.35,
+      "roa": 4.20349990979614,
+      "opm": 16,
+      "npm": 7.741721120832872,
+      "financingMargin": null,
+      "interestCoverage": 3.4133016627078385,
+      "debtToEquity": 0.47825549789967875,
+      "equity": 8094,
+      "salesCagr3y": 3,
+      "profitCagr3y": -6,
+      "promoterPct": 42.55,
+      "revenueLatest": 9029,
+      "profitLatest": 699,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 5291,
+          "profit": 784
+        },
+        {
+          "year": "FY2022",
+          "revenue": 6004,
+          "profit": 882
+        },
+        {
+          "year": "FY2023",
+          "revenue": 8157,
+          "profit": 315
+        },
+        {
+          "year": "FY2024",
+          "revenue": 9376,
+          "profit": 356
+        },
+        {
+          "year": "FY2025",
+          "revenue": 8518,
+          "profit": 270
+        },
+        {
+          "year": "FY2026",
+          "revenue": 9029,
+          "profit": 699
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/RAMCOCEM/consolidated/",
+      "sectorSlug": "cement",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.792,
+      "quotePrice": 801.6
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "name": "Bharti Airtel Ltd",
+      "price": 2015.7,
+      "weekHigh": 2173,
+      "weekLow": 1726,
+      "marketCapCr": 1259932,
+      "pe": 37.7,
+      "bookValue": 253,
+      "pb": 7.9671936758893285,
+      "dividendYield": 1.18,
+      "roce": 17.6,
+      "roe": 20.3,
+      "roa": 6.2018105040036815,
+      "opm": 55,
+      "npm": 16.031909296450255,
+      "financingMargin": null,
+      "interestCoverage": 5.405427974947808,
+      "debtToEquity": 1.310988413828267,
+      "equity": 149057,
+      "salesCagr3y": 15,
+      "profitCagr3y": 45,
+      "promoterPct": 50.07,
+      "revenueLatest": 210973,
+      "profitLatest": 33823,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 100616,
+          "profit": -12364
+        },
+        {
+          "year": "FY2022",
+          "revenue": 116547,
+          "profit": 8305
+        },
+        {
+          "year": "FY2023",
+          "revenue": 139145,
+          "profit": 12287
+        },
+        {
+          "year": "FY2024",
+          "revenue": 149982,
+          "profit": 8558
+        },
+        {
+          "year": "FY2025",
+          "revenue": 172985,
+          "profit": 37481
+        },
+        {
+          "year": "FY2026",
+          "revenue": 210973,
+          "profit": 33823
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/BHARTIARTL/consolidated/",
+      "sectorSlug": "telecom",
+      "lens": "operating",
+      "note": "The telecom operator. Tower and enterprise names in this sector are different businesses, so treat the rank as a first cut.",
+      "pledgePct": null,
+      "description": null,
+      "changePct": -1.673,
+      "quotePrice": 2015.7
+    },
+    {
+      "symbol": "IDEA",
+      "name": "Vodafone Idea Ltd",
+      "price": 11.9,
+      "weekHigh": 15.8,
+      "weekLow": 8.13,
+      "marketCapCr": 128711,
+      "pe": null,
+      "bookValue": -4.09,
+      "pb": null,
+      "dividendYield": 0,
+      "roce": -1.72,
+      "roe": null,
+      "roa": 18.03057976308511,
+      "opm": 42,
+      "npm": 76.9995320125688,
+      "financingMargin": null,
+      "interestCoverage": 0.8773668294952315,
+      "debtToEquity": null,
+      "equity": -35758,
+      "salesCagr3y": 2,
+      "profitCagr3y": 6,
+      "promoterPct": 25.64,
+      "revenueLatest": 44873,
+      "profitLatest": 34552,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 41952,
+          "profit": -44233
+        },
+        {
+          "year": "FY2022",
+          "revenue": 38516,
+          "profit": -28245
+        },
+        {
+          "year": "FY2023",
+          "revenue": 42177,
+          "profit": -29301
+        },
+        {
+          "year": "FY2024",
+          "revenue": 42652,
+          "profit": -31238
+        },
+        {
+          "year": "FY2025",
+          "revenue": 43572,
+          "profit": -27384
+        },
+        {
+          "year": "FY2026",
+          "revenue": 44873,
+          "profit": 34552
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/IDEA/consolidated/",
+      "sectorSlug": "telecom",
+      "lens": "operating",
+      "note": "Vodafone Idea has been loss-making, with a balance sheet the rest of this sector does not share. A weak score is the comparison doing its job.",
+      "pledgePct": null,
+      "description": null,
+      "changePct": 2.234,
+      "quotePrice": 11.9
+    },
+    {
+      "symbol": "INDUSTOWER",
+      "name": "Indus Towers Ltd",
+      "price": 375.25,
+      "weekHigh": 482,
+      "weekLow": 356,
+      "marketCapCr": 98997,
+      "pe": 13.9,
+      "bookValue": 150,
+      "pb": 2.5016666666666665,
+      "dividendYield": 3.69,
+      "roce": 19.5,
+      "roe": 19.1,
+      "roa": 10.018930098857183,
+      "opm": 55,
+      "npm": 21.98935155264211,
+      "financingMargin": null,
+      "interestCoverage": 9.409931325937665,
+      "debtToEquity": 0.532891086112092,
+      "equity": 39646,
+      "salesCagr3y": 5,
+      "profitCagr3y": 49,
+      "promoterPct": 51.26,
+      "revenueLatest": 32493,
+      "profitLatest": 7145,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 13954,
+          "profit": 3779
+        },
+        {
+          "year": "FY2022",
+          "revenue": 27717,
+          "profit": 6373
+        },
+        {
+          "year": "FY2023",
+          "revenue": 28382,
+          "profit": 2040
+        },
+        {
+          "year": "FY2024",
+          "revenue": 28601,
+          "profit": 6036
+        },
+        {
+          "year": "FY2025",
+          "revenue": 30123,
+          "profit": 9932
+        },
+        {
+          "year": "FY2026",
+          "revenue": 32493,
+          "profit": 7145
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/INDUSTOWER/consolidated/",
+      "sectorSlug": "telecom",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.728,
+      "quotePrice": 375.25
+    },
+    {
+      "symbol": "TATACOMM",
+      "name": "Tata Communications Ltd",
+      "price": 1755.7,
+      "weekHigh": 2110,
+      "weekLow": 1322,
+      "marketCapCr": 50116,
+      "pe": 41.4,
+      "bookValue": 119,
+      "pb": 14.753781512605043,
+      "dividendYield": 1.01,
+      "roce": 14.6,
+      "roe": 32.6,
+      "roa": 3.524587266235373,
+      "opm": 19,
+      "npm": 4.01967503930976,
+      "financingMargin": null,
+      "interestCoverage": 6.328083989501312,
+      "debtToEquity": 3.553524804177546,
+      "equity": 3447,
+      "salesCagr3y": 12,
+      "profitCagr3y": -15,
+      "promoterPct": 58.85,
+      "revenueLatest": 24803,
+      "profitLatest": 997,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 17100,
+          "profit": 1252
+        },
+        {
+          "year": "FY2022",
+          "revenue": 16725,
+          "profit": 1485
+        },
+        {
+          "year": "FY2023",
+          "revenue": 17838,
+          "profit": 1801
+        },
+        {
+          "year": "FY2024",
+          "revenue": 20969,
+          "profit": 970
+        },
+        {
+          "year": "FY2025",
+          "revenue": 23109,
+          "profit": 1837
+        },
+        {
+          "year": "FY2026",
+          "revenue": 24803,
+          "profit": 997
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/TATACOMM/consolidated/",
+      "sectorSlug": "telecom",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": 1.987,
+      "quotePrice": 1755.7
+    },
+    {
+      "symbol": "TMPV",
+      "name": "Tata Motors Passenger Vehicles Ltd",
+      "price": 258.25,
+      "weekHigh": 408,
+      "weekLow": 252,
+      "marketCapCr": 94967,
+      "pe": 20,
+      "bookValue": 285,
+      "pb": 0.906140350877193,
+      "dividendYield": 1.14,
+      "roce": 2.73,
+      "roe": 75.7,
+      "roa": 21.795199755267163,
+      "opm": 6,
+      "npm": 24.627363803779705,
+      "financingMargin": null,
+      "interestCoverage": 6.621506897771489,
+      "debtToEquity": 0.7059017739229754,
+      "equity": 112068,
+      "salesCagr3y": -1,
+      "profitCagr3y": 232,
+      "promoterPct": 42.5,
+      "revenueLatest": 335582,
+      "profitLatest": 82645,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 249795,
+          "profit": -13395
+        },
+        {
+          "year": "FY2022",
+          "revenue": 278454,
+          "profit": -11309
+        },
+        {
+          "year": "FY2023",
+          "revenue": 345967,
+          "profit": 2690
+        },
+        {
+          "year": "FY2024",
+          "revenue": 434016,
+          "profit": 31807
+        },
+        {
+          "year": "FY2025",
+          "revenue": 366094,
+          "profit": 28149
+        },
+        {
+          "year": "FY2026",
+          "revenue": 335582,
+          "profit": 82645
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/TMPV/consolidated/",
+      "sectorSlug": "automobiles",
+      "lens": "operating",
+      "note": "Tata Motors Passenger Vehicles, including Jaguar Land Rover. The commercial-vehicle company is listed separately, so this rank is the passenger-vehicle business.",
+      "pledgePct": null,
+      "description": null,
+      "changePct": -1.75,
+      "quotePrice": 258.25
+    },
+    {
+      "symbol": "NESTLEIND",
+      "name": "Nestle India Ltd",
+      "price": 1285.5,
+      "weekHigh": 1553,
+      "weekLow": 1147,
+      "marketCapCr": 247817,
+      "pe": 62.3,
+      "bookValue": 30,
+      "pb": 42.85,
+      "dividendYield": 0.93,
+      "roce": 85.3,
+      "roe": 74.2,
+      "eps": 18.15,
+      "roa": 24.682562076749438,
+      "opm": 23,
+      "npm": 15.11120708270352,
+      "financingMargin": null,
+      "interestCoverage": 33.29746835443038,
+      "debtToEquity": 0.08031850441405573,
+      "equity": 5777,
+      "salesCagr3y": 2,
+      "profitCagr3y": 2,
+      "promoterPct": 62.76,
+      "revenueLatest": 23155,
+      "profitLatest": 3499,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2025",
+          "revenue": 20202,
+          "profit": 3208
+        },
+        {
+          "year": "FY2026",
+          "revenue": 23155,
+          "profit": 3499
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/NESTLEIND/consolidated/",
+      "sectorSlug": "fmcg",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.086,
+      "quotePrice": 1285.5
+    },
+    {
+      "symbol": "SBICARD",
+      "name": "SBI Cards & Payment Services Ltd",
+      "price": 566.8,
+      "weekHigh": null,
+      "weekLow": null,
+      "marketCapCr": null,
+      "pe": 24.89240228370663,
+      "bookValue": null,
+      "pb": null,
+      "dividendYield": null,
+      "roce": null,
+      "roe": 15,
+      "eps": 22.77,
+      "roa": 3.0477342409496218,
+      "opm": null,
+      "npm": 10.888900055273604,
+      "financingMargin": 11,
+      "interestCoverage": null,
+      "debtToEquity": 2.786512928022362,
+      "equity": 17172,
+      "salesCagr3y": null,
+      "profitCagr3y": null,
+      "promoterPct": 68.86,
+      "revenueLatest": 19901,
+      "profitLatest": 2167,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 9301,
+          "profit": 985
+        },
+        {
+          "year": "FY2022",
+          "revenue": 10679,
+          "profit": 1616
+        },
+        {
+          "year": "FY2023",
+          "revenue": 13670,
+          "profit": 2258
+        },
+        {
+          "year": "FY2024",
+          "revenue": 16986,
+          "profit": 2408
+        },
+        {
+          "year": "FY2025",
+          "revenue": 18074,
+          "profit": 1916
+        },
+        {
+          "year": "FY2026",
+          "revenue": 19901,
+          "profit": 2167
+        }
+      ],
+      "statement": "consolidated",
+      "screenerUrl": "https://www.screener.in/company/SBICARD/consolidated/",
+      "sectorSlug": "nbfc",
+      "lens": "nbfc",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -1.98,
+      "quotePrice": 566.8
+    },
+    {
+      "symbol": "COLPAL",
+      "name": "Colgate-Palmolive (India) Ltd",
+      "price": 1745.3,
+      "weekHigh": 2302,
+      "weekLow": 1564,
+      "marketCapCr": 47432,
+      "pe": 34.3,
+      "bookValue": 59.5,
+      "pb": 29.332773109243696,
+      "dividendYield": 2.77,
+      "roce": 108,
+      "roe": 82.7,
+      "eps": 48.73,
+      "roa": 36.42111050027488,
+      "opm": 31,
+      "npm": 21.955260977630488,
+      "financingMargin": null,
+      "interestCoverage": 467.5,
+      "debtToEquity": 0.030303030303030304,
+      "equity": 1617,
+      "salesCagr3y": 5,
+      "profitCagr3y": 8,
+      "promoterPct": 51,
+      "revenueLatest": 6035,
+      "profitLatest": 1325,
+      "yearLabel": "Mar 2026",
+      "history": [
+        {
+          "year": "FY2021",
+          "revenue": 4841,
+          "profit": 1035
+        },
+        {
+          "year": "FY2022",
+          "revenue": 5100,
+          "profit": 1078
+        },
+        {
+          "year": "FY2023",
+          "revenue": 5226,
+          "profit": 1047
+        },
+        {
+          "year": "FY2024",
+          "revenue": 5680,
+          "profit": 1324
+        },
+        {
+          "year": "FY2025",
+          "revenue": 6040,
+          "profit": 1437
+        },
+        {
+          "year": "FY2026",
+          "revenue": 6035,
+          "profit": 1325
+        }
+      ],
+      "statement": "standalone",
+      "screenerUrl": "https://www.screener.in/company/COLPAL/",
+      "sectorSlug": "fmcg",
+      "lens": "operating",
+      "note": null,
+      "pledgePct": null,
+      "description": null,
+      "changePct": -0.835,
+      "quotePrice": 1745.3
+    }
+  ],
+  "errors": []
+}

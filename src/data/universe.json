@@ -1,0 +1,97 @@
+{
+  "sectors": [
+    {
+      "slug": "information-technology",
+      "name": "Information Technology",
+      "lens": "operating",
+      "kicker": "Services",
+      "summary": "IT services firms usually earn high returns and carry little debt. Inside this set, the better stock is the one that still grows without asking for a boom-time multiple.",
+      "symbols": ["TCS", "INFY", "HCLTECH", "WIPRO", "TECHM", "LTM", "PERSISTENT", "COFORGE"]
+    },
+    {
+      "slug": "banks",
+      "name": "Banks",
+      "lens": "bank",
+      "kicker": "Lending",
+      "summary": "Banks are not ranked on debt. Deposits are the raw material. The score uses return on equity, return on assets, growth, and how expensive the stock is against its book.",
+      "symbols": ["HDFCBANK", "ICICIBANK", "SBIN", "KOTAKBANK", "AXISBANK", "INDUSINDBK", "BANKBARODA"]
+    },
+    {
+      "slug": "pharmaceuticals",
+      "name": "Pharmaceuticals",
+      "lens": "operating",
+      "kicker": "Healthcare",
+      "summary": "Formulation and API companies. Margins and whether profit has kept pace with sales separate a sturdy franchise from a one-year spike.",
+      "symbols": ["SUNPHARMA", "DRREDDY", "CIPLA", "DIVISLAB", "LUPIN", "TORNTPHARM", "AUROPHARMA"]
+    },
+    {
+      "slug": "automobiles",
+      "name": "Automobiles",
+      "lens": "operating",
+      "kicker": "Manufacturing",
+      "summary": "Cars, two-wheelers, and commercial vehicles. Where a finance arm is consolidated, interest looks heavier than the factory alone. That is called out on the stock.",
+      "symbols": ["MARUTI", "TMPV", "M&M", "BAJAJ-AUTO", "EICHERMOT", "HEROMOTOCO", "TVSMOTOR"]
+    },
+    {
+      "slug": "fmcg",
+      "name": "FMCG",
+      "lens": "operating",
+      "kicker": "Consumer",
+      "summary": "Staples with high returns and, often, rich multiples. The stronger name still compounds without demanding a luxury price for ordinary growth.",
+      "symbols": ["HINDUNILVR", "ITC", "NESTLEIND", "BRITANNIA", "DABUR", "MARICO", "COLPAL"]
+    },
+    {
+      "slug": "energy",
+      "name": "Oil, gas and power",
+      "lens": "operating",
+      "kicker": "Energy",
+      "summary": "Producers, refiners, and utilities. Commodity years flatter margins, so the rank leans on the balance sheet as well as the latest profit.",
+      "symbols": ["RELIANCE", "ONGC", "BPCL", "IOC", "NTPC", "POWERGRID", "TATAPOWER"]
+    },
+    {
+      "slug": "metals",
+      "name": "Metals and mining",
+      "lens": "operating",
+      "kicker": "Commodities",
+      "summary": "Steel, aluminium, and miners. A cycle peak can make an average balance sheet look clever. Prefer the name that stayed profitable with less leverage.",
+      "symbols": ["TATASTEEL", "JSWSTEEL", "HINDALCO", "VEDL", "NMDC", "SAIL", "NATIONALUM"]
+    },
+    {
+      "slug": "nbfc",
+      "name": "NBFCs",
+      "lens": "nbfc",
+      "kicker": "Credit",
+      "summary": "Non-bank lenders. Borrowing is the business, so debt is compared only with other lenders. Returns, the financing margin, and growth do the separating.",
+      "symbols": ["BAJFINANCE", "CHOLAFIN", "SHRIRAMFIN", "MUTHOOTFIN", "SBICARD", "MANAPPURAM", "PFC"]
+    },
+    {
+      "slug": "cement",
+      "name": "Cement",
+      "lens": "operating",
+      "kicker": "Materials",
+      "summary": "Regional and capital-heavy. A good reading pairs a respectable return with a balance sheet that can fund the next kiln without strain.",
+      "symbols": ["ULTRACEMCO", "SHREECEM", "AMBUJACEM", "ACC", "DALBHARAT", "RAMCOCEM"]
+    },
+    {
+      "slug": "telecom",
+      "name": "Telecom",
+      "lens": "operating",
+      "kicker": "Communication",
+      "summary": "A concentrated industry. One profitable operator can lead because others carry a stretched balance sheet. Read the verdict with that in mind.",
+      "symbols": ["BHARTIARTL", "IDEA", "INDUSTOWER", "TATACOMM"]
+    }
+  ],
+  "notes": {
+    "M&M": "Consolidated figures include the financial-services arm, so debt and interest are heavier than the vehicle business alone.",
+    "TMPV": "Tata Motors Passenger Vehicles, including Jaguar Land Rover. The commercial-vehicle company is listed separately, so this rank is the passenger-vehicle business.",
+    "RELIANCE": "A conglomerate placed with energy peers because oil, refining, and fuels still shape the statements. The rank is only against that set.",
+    "ITC": "Cigarettes still contribute a large share of profit, alongside foods, hotels, and paper. The margin is not a pure staples margin.",
+    "VEDL": "Several commodities sit in one group. Leverage and any promoter pledge matter more here than a single year's margin.",
+    "IDEA": "Vodafone Idea has been loss-making, with a balance sheet the rest of this sector does not share. A weak score is the comparison doing its job.",
+    "PFC": "A government-backed infrastructure lender. High borrowings are structural and are scored only against other NBFCs.",
+    "BHARTIARTL": "The mobile operator. Tower and enterprise companies in this sector are different businesses, so treat the rank as a first cut.",
+    "INDUSTOWER": "A tower company, not a mobile operator. Its margin and multiple are being set next to Bharti Airtel, which sells the connection itself.",
+    "SBIN": "India's largest bank. A lower multiple is common for a public-sector lender. The score asks whether the return on assets justifies it.",
+    "HDFCBANK": "Three-year growth still includes the HDFC Ltd merger. Read it beside return on assets, not as purely organic growth."
+  }
+}
