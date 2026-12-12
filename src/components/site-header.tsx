@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { AccountButton } from "@/components/account-button"
 
 const LINKS = [
   { href: "/shares", label: "All shares" },
@@ -7,14 +8,14 @@ const LINKS = [
   { href: "/method", label: "Method" },
 ]
 
-export function SiteHeader() {
+export function SiteHeader({ showAccount = true }: { showAccount?: boolean }) {
   return (
     <header className="min-w-0 border-b border-border/80">
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
         <Link href="/" className="group flex items-baseline gap-3">
           <span className="whitespace-nowrap font-serif text-2xl tracking-tight text-foreground">Bazaar Board</span>
           <span className="hidden text-xs uppercase tracking-[0.16em] text-muted-foreground sm:inline">
-            NSE shares
+            Markets
           </span>
         </Link>
         <nav className="flex flex-wrap items-center gap-1 text-sm">
@@ -27,6 +28,7 @@ export function SiteHeader() {
               {link.label}
             </Link>
           ))}
+          {showAccount ? <AccountButton /> : null}
         </nav>
       </div>
     </header>

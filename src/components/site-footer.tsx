@@ -1,3 +1,4 @@
+import Link from "next/link"
 import { snapshotWhen } from "@/lib/format"
 
 export function SiteFooter({ asOf, sources }: { asOf: string; sources: string[] }) {
@@ -10,6 +11,11 @@ export function SiteFooter({ asOf, sources }: { asOf: string; sources: string[] 
           buy, sell, or hold any share.
         </p>
         <p>{sources.join(" · ")}</p>
+        <p>
+          <Link href="/admin" className="underline-offset-4 hover:underline">
+            Admin
+          </Link>
+        </p>
       </div>
     </footer>
   )
